@@ -7,6 +7,8 @@ detailed-description: Perform systematic clustering analysis on biological data 
 starting-prompt: Cluster my samples by gene expression to identify biological subtypes . .
 ---
 
+> **Requires the full OmicsClaw repository.** This folder is the skill text only. `scripts/`, `knowledge_base/`, and `references/` named below are not in this collection. Clone https://github.com/TianGzlab/OmicsClaw at `90a3bec3e6549bc33dddbf67e4b23869736c49d1` and run from that checkout. Details: `../README.md`.
+
 # Bulk Omics Clustering Analysis
 
 Systematic workflow for clustering biological samples, features, or any quantitative data matrix. Implements multiple clustering algorithms with rigorous validation, comparison, and interpretation to identify meaningful data groupings.

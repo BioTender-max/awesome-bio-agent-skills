@@ -6,7 +6,7 @@ Thank you for considering a contribution to Awesome Bio Agent Skills. This list 
 
 A skill is eligible for inclusion if it:
 
-- Is a self-contained `SKILL.md` folder compatible with Claude-based agent frameworks (OpenClaw, NanoClaw, Biomni, or equivalent).
+- Is a `SKILL.md` folder compatible with Claude-based agent frameworks (OpenClaw, NanoClaw, Biomni, or equivalent). OmicsClaw entries already in this list are an exception: they are catalog text and require the full upstream OmicsClaw repository. Do not describe those copies as self-contained installs.
 - Covers a biomedical or bioinformatics topic (genomics, proteomics, single-cell, clinical AI, protein design, etc.).
 - Is publicly available in an open-source repository.
 - Has a clear, accurate one-sentence description.

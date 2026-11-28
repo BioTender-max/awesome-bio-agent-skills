@@ -337,12 +337,11 @@ print(f"Genes passing filters: {len(valid_genes)}/{len(gene_files)}")
 
 ---
 
-## BixBench Patterns
+## Analysis patterns
 
 ### Pattern: Median Parsimony Sites
 
 ```python
-# Question: "What is the median number of parsimony informative sites?"
 
 # 1. Batch compute
 pi_results = batch_parsimony_informative(gene_files)
@@ -359,7 +358,6 @@ print(f"Median PI sites: {median_pi:.4f}")
 ### Pattern: Percentage Above Threshold
 
 ```python
-# Question: "What percentage of alignments have >100 PI sites?"
 
 pi_counts = [result[0] for result in pi_results.values()]
 above_threshold = sum(1 for count in pi_counts if count > 100)
@@ -371,7 +369,6 @@ print(f"Percentage > 100 PI sites: {percentage:.2f}%")
 ### Pattern: Ratio of Minimums
 
 ```python
-# Question: "What is the ratio of minimum PI sites (fungi / animals)?"
 
 fungi_pi = batch_parsimony_informative(fungi_genes)
 animal_pi = batch_parsimony_informative(animal_genes)

@@ -1,6 +1,6 @@
-# BixBench Question Patterns
+# Question patterns
 
-All 10 common question patterns with examples from BixBench validation.
+All 10 common question patterns with examples from validation.
 
 ## Pattern 1: Basic DEG Count
 

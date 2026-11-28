@@ -98,7 +98,7 @@ Each step links to detailed examples in references/.
 Replaced verbose examples with 4 clear patterns:
 - Standard DEG enrichment (ORA)
 - Ranked gene list (GSEA)
-- BixBench enrichment question
+- enrichment question
 - Multi-organism enrichment
 
 Each pattern has one-line description and links to details.

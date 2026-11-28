@@ -15,7 +15,8 @@ tags: [genomics, transcriptomics, single-cell, proteomics, protein-design, clini
 
 A **router/index skill** over **1,677 deduplicated biomedical AI agent skills**, aggregated and
 deduplicated from **20 open-source repositories** into **15 categories**. Each skill is a
-self-contained `SKILL.md` folder compatible with Claude-based agent frameworks.
+`SKILL.md` folder compatible with Claude-based agent frameworks. OmicsClaw entries are not
+self-contained: they require the full upstream OmicsClaw repository.
 
 - Repository: **https://github.com/BioTender-max/awesome-bio-agent-skills**
 - Machine-readable index (authoritative): **`https://raw.githubusercontent.com/BioTender-max/awesome-bio-agent-skills/main/bioskill_index_v3.csv`** (1,677 rows)
@@ -84,7 +85,9 @@ print(skill_md)   # read it, then follow its instructions
 ```
 
 Some skills ship supporting files (`scripts/`, `references/`); list a folder via the GitHub API or
-clone it (Step 3) if you need them.
+clone it (Step 3) if you need them. OmicsClaw skills (`source_repo` = `omicsclaw`) do not: this
+collection has their `SKILL.md` only. Clone `https://github.com/TianGzlab/OmicsClaw` at
+`90a3bec3e6549bc33dddbf67e4b23869736c49d1` instead of copying `skills/omicsclaw/<name>/`.
 
 ### Step 3 — Offline / bulk / private fallback (clone)
 
@@ -149,7 +152,7 @@ filter the index. (`bio-agent-skills-hub` is this self-referential hub entry.)
 | `bioclaw_hub` — [zongtingwei/Bioclaw_Skills_Hub](https://github.com/zongtingwei/Bioclaw_Skills_Hub) | 46 | Ten-category biological skills hub. |
 | `bioclaw` — [Runchuan-BU/BioClaw](https://github.com/Runchuan-BU/BioClaw) | 37 | Core bioinformatics tools and database query skills. |
 | `omics` — [fmschulz/omics-skills](https://github.com/fmschulz/omics-skills) | 29 | Single-cell and spatial omics specialized skills. |
-| `omicsclaw` — [TianGzlab/OmicsClaw](https://github.com/TianGzlab/OmicsClaw) | 28 | 6-omics domain skills: spatial, scRNA, bulk RNA, genomics, proteomics, metabolomics. |
+| `omicsclaw` — [TianGzlab/OmicsClaw](https://github.com/TianGzlab/OmicsClaw) | 28 | 6-omics domain skills. Not self-contained here; requires the full upstream repository. |
 | `adaptyv` — [adaptyvbio/protein-design-skills](https://github.com/adaptyvbio/protein-design-skills) | 21 | Protein design toolkit: RFdiffusion, ProteinMPNN, Boltz, Chai. |
 | `pantheon` — [aristoteleo/PantheonOS](https://github.com/aristoteleo/PantheonOS) | 18 | Single-cell and spatial transcriptomics (Dynamo/Spateo team). |
 | `evoskills` — [EvoScientist/EvoSkills](https://github.com/EvoScientist/EvoSkills) | 13 | Research-lifecycle skills: ideation, planning, execution, writing, review. |

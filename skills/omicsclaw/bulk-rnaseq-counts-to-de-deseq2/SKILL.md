@@ -7,6 +7,8 @@ detailed-description: Perform differential expression analysis using DESeq2 on R
 starting-prompt: Perform differential expression analysis using DESeq2 on my RNA-seq raw count data . . 
 ---
 
+> **Requires the full OmicsClaw repository.** This folder is the skill text only. `scripts/`, `knowledge_base/`, and `references/` named below are not in this collection. Clone https://github.com/TianGzlab/OmicsClaw at `90a3bec3e6549bc33dddbf67e4b23869736c49d1` and run from that checkout. Details: `../README.md`.
+
 # DESeq2 Differential Expression Analysis
 
 Core DESeq2 workflow for RNA-seq differential expression analysis with count data.

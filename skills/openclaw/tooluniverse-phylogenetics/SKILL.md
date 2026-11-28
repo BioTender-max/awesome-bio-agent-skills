@@ -25,7 +25,6 @@ Apply when users:
 - Need to build trees (NJ, UPGMA, parsimony) from alignments
 - Ask about Robinson-Foulds distance or tree comparison
 
-**BixBench Coverage**: 33 questions across 8 projects (bix-4, bix-11, bix-12, bix-25, bix-35, bix-38, bix-45, bix-60)
 
 **NOT for** (use other skills instead):
 - Multiple sequence alignment generation → Use external tools (MUSCLE, MAFFT, ClustalW)
@@ -38,7 +37,7 @@ Apply when users:
 ## Core Principles
 
 1. **Data-first approach** - Discover and validate all input files (alignments, trees) before any analysis
-2. **PhyKIT-compatible** - Use PhyKIT functions for treeness, RCV, DVMC, parsimony, evolutionary rate (matches BixBench expected outputs)
+2. **PhyKIT-compatible** - Use PhyKIT functions for treeness, RCV, DVMC, parsimony, evolutionary rate (matches the requested output precision)
 3. **Format-flexible** - Support FASTA, PHYLIP, Nexus, Newick, and auto-detect formats
 4. **Batch processing** - Process hundreds of gene alignments/trees in a single analysis
 5. **Statistical rigor** - Mann-Whitney U, medians, percentiles, standard deviations with scipy.stats
@@ -154,7 +153,7 @@ See `scripts/tree_statistics.py` for implementation.
 
 ---
 
-## Common Analysis Patterns (BixBench)
+## Common Analysis Patterns ()
 
 ### Pattern 1: Single Metric Across Groups
 
@@ -341,7 +340,7 @@ See `references/parsimony_analysis.md` for full workflow.
 
 ---
 
-## Answer Extraction for BixBench
+## Answer Extraction for 
 
 | Question Pattern | Extraction Method |
 |-----------------|-------------------|
@@ -362,21 +361,6 @@ See `references/parsimony_analysis.md` for full workflow.
 - **P-values**: Scientific notation for very small values
 - **U statistics**: Integer (no decimals)
 - **Always check question wording**: "rounded to 3 decimal places" overrides defaults
-
----
-
-## BixBench Question Coverage
-
-| Project | Questions | Metrics |
-|---------|-----------|---------|
-| **bix-4** | 7 | DVMC analysis (fungi vs animals) |
-| **bix-11** | 6 | Treeness analysis (median, percentages, Mann-Whitney U) |
-| **bix-12** | 5 | Parsimony informative sites (counts, percentages, ratios) |
-| **bix-25** | 2 | Treeness/RCV with gap filtering |
-| **bix-35** | 4 | Evolutionary rate (specific genes, comparisons) |
-| **bix-38** | 5 | Tree length (fold-change, variance, paired ratios) |
-| **bix-45** | 4 | RCV (Mann-Whitney U, medians, paired differences) |
-| **bix-60** | 1 | Average treeness across multiple trees |
 
 ---
 

@@ -7,6 +7,8 @@ detailed-description: "Submit two groups of experiment accession IDs to ChIP-Atl
 starting-prompt: Compare two sets of ChIP-seq experiments to find differential peaks using ChIP-Atlas.
 ---
 
+> **Requires the full OmicsClaw repository.** This folder is the skill text only. `scripts/`, `knowledge_base/`, and `references/` named below are not in this collection. Clone https://github.com/TianGzlab/OmicsClaw at `90a3bec3e6549bc33dddbf67e4b23869736c49d1` and run from that checkout. Details: `../README.md`.
+
 # ChIP-Atlas Diff Analysis
 
 Compare two groups of experiments to identify differential peak regions (DPR) or differentially methylated regions (DMR) using the ChIP-Atlas Diff Analysis API.

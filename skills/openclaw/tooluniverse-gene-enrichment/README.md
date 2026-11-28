@@ -83,12 +83,10 @@ Pass Rate: 50/50 (100.0%)
 | Pathway Details | 3 | Reactome, KEGG, WikiPathways |
 | Organisms | 2 | Mouse gseapy, PANTHER mouse |
 | Library Discovery | 2 | List libraries, version verification |
-| BixBench | 4 | Adjusted p-val, most enriched, GSEA metabolic, enrichGO equivalent |
+| Question patterns | 4 | Adjusted p-value lookup, top pathway, GSEA, enrichr equivalent |
 | Integration | 2 | Full pipeline, comparative enrichment |
 
-## BixBench Question Support
-
-This skill is designed to answer BixBench-style enrichment questions:
+## Common enrichment questions
 
 1. **"What is the adjusted p-val for [GO term] from enrichGO enrichment analysis?"**
    - Use `gseapy.enrichr()` with GO library, search results for specific term

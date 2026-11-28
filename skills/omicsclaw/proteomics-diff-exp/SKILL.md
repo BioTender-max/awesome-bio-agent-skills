@@ -7,6 +7,8 @@ detailed-description: "Analyze TMT or LFQ mass spectrometry proteomics data for 
 starting-prompt: Perform differential protein expression analysis on my proteomics mass spectrometry data.
 ---
 
+> **Requires the full OmicsClaw repository.** This folder is the skill text only. `scripts/`, `knowledge_base/`, and `references/` named below are not in this collection. Clone https://github.com/TianGzlab/OmicsClaw at `90a3bec3e6549bc33dddbf67e4b23869736c49d1` and run from that checkout. Details: `../README.md`.
+
 # Proteomics Differential Expression (limma + DEqMS)
 
 Differential protein expression analysis for TMT/LFQ mass spectrometry proteomics data using limma linear models with DEqMS PSM-count-aware variance correction.

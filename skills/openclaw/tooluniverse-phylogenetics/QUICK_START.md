@@ -152,7 +152,6 @@ data/
 ### Workflow 1: DVMC Comparison
 
 ```python
-# Question: "What is the median DVMC for fungi?"
 
 fungi_genes = discover_gene_files("data/", group_name="fungi")
 fungi_dvmc = batch_dvmc(fungi_genes)
@@ -164,7 +163,6 @@ print(f"Median DVMC: {median_dvmc:.4f}")
 ### Workflow 2: Parsimony Sites Ratio
 
 ```python
-# Question: "What is the ratio of minimum PI sites (fungi / animals)?"
 
 fungi_pi = batch_parsimony_informative(fungi_genes)
 animal_pi = batch_parsimony_informative(animal_genes)
@@ -180,7 +178,6 @@ print(f"Ratio: {ratio:.4f}")
 ### Workflow 3: Percentage Above Threshold
 
 ```python
-# Question: "What percentage of trees have treeness > 0.45?"
 
 treeness_results = batch_treeness(gene_files)
 values = list(treeness_results.values())

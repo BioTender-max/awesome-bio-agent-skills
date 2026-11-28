@@ -1,6 +1,6 @@
 # tooluniverse-epigenomics
 
-Production-ready genomics and epigenomics data processing for BixBench questions.
+Production-ready genomics and epigenomics data processing.
 
 ## Overview
 
@@ -97,7 +97,7 @@ Phase 12: Genome-Wide Statistics         -  3/3  PASS
 Phase 13: Multiple Testing Correction    -  2/2  PASS
 Phase 14: Manifest Processing            -  3/3  PASS
 Phase 15: ToolUniverse Integration       -  6/6  PASS
-Phase 16: BixBench-Style Questions       -  5/5  PASS
+Phase 16: -Style Questions       -  5/5  PASS
 Phase 17: Edge Cases                     -  4/4  PASS
 ```
 
@@ -153,7 +153,7 @@ Phase 17: Edge Cases                     -  4/4  PASS
 python test_skill.py
 ```
 
-## BixBench Question Types Supported
+## Question types
 
 1. **Differential methylation**: "How many CpG sites show significant differential methylation?"
 2. **Chromosome density**: "What is the ratio of age-related CpG density between chr19 and chr1?"

@@ -41,7 +41,7 @@ bioskill install
 
 Now tracking NVIDIA BioNeMo Agent Toolkit, Claude Science built-in skills, and the emerging ecosystem of agent-callable tools for life sciences.
 
-1,723 deduplicated skills from 22 open-source repositories, organized into 16 categories. Each skill is a self-contained `SKILL.md` folder compatible with Claude-based agent frameworks ([OpenClaw](https://github.com/openclaw/openclaw), [NanoClaw](https://github.com/qwibitai/nanoclaw), [Biomni](https://github.com/Phylo-AI/biomni)).
+1,723 deduplicated skills from 22 open-source repositories, organized into 16 categories. Each skill is a `SKILL.md` folder compatible with Claude-based agent frameworks ([OpenClaw](https://github.com/openclaw/openclaw), [NanoClaw](https://github.com/qwibitai/nanoclaw), [Biomni](https://github.com/Phylo-AI/biomni)). OmicsClaw entries are catalog text only and require the full upstream OmicsClaw repository.
 
 ---
 
@@ -864,7 +864,7 @@ This collection aggregates and deduplicates skills from the following open-sourc
 | [zongtingwei/Bioclaw_Skills_Hub](https://github.com/zongtingwei/Bioclaw_Skills_Hub) | 46 | Ten-category biological skills hub. |
 | [Runchuan-BU/BioClaw](https://github.com/Runchuan-BU/BioClaw) | 37 | Core bioinformatics tools and database query skills. |
 | [fmschulz/omics-skills](https://github.com/fmschulz/omics-skills) | 29 | Single-cell and spatial omics specialized skills. |
-| [TianGzlab/OmicsClaw](https://github.com/TianGzlab/OmicsClaw) | 28 | 6-omics domain skills: spatial, scRNA-seq, bulk RNA-seq, genomics, proteomics, metabolomics. |
+| [TianGzlab/OmicsClaw](https://github.com/TianGzlab/OmicsClaw) | 28 | 6-omics domain skills. Not self-contained here; use the full upstream repository. |
 | [adaptyvbio/protein-design-skills](https://github.com/adaptyvbio/protein-design-skills) | 21 | Full protein design toolkit: RFDiffusion, ProteinMPNN, Boltz, Chai. |
 | [aristoteleo/PantheonOS](https://github.com/aristoteleo/PantheonOS) | 18 | Single-cell and spatial transcriptomics skills. Dynamo/Spateo team. |
 | [EvoScientist/EvoSkills](https://github.com/EvoScientist/EvoSkills) | 13 | Research-lifecycle skills: ideation, paper planning, experiment execution, writing, and review. |
@@ -875,9 +875,11 @@ This collection aggregates and deduplicates skills from the following open-sourc
 | [JimLiu/science-skills](https://github.com/JimLiu/science-skills) | 29 | Reverse-engineered Claude Science built-in skills: structure prediction, design, genomics, single-cell, literature, and compute. |
 | [BioTender-max/awesome-bio-agent-skills](https://github.com/BioTender-max/awesome-bio-agent-skills) | 2 | First-party skills: the collection hub, and deep-research-adapted (Apache-2.0 derivative of google-gemini/demolab; not CC0). |
 
+OmicsClaw rows above are not standalone installs. `skills/omicsclaw/` contains each skill's `SKILL.md` and not the `scripts/`, `knowledge_base/`, or `references/` files those documents tell an agent to run. Clone [TianGzlab/OmicsClaw](https://github.com/TianGzlab/OmicsClaw) at the commit in [`skills/omicsclaw/README.md`](skills/omicsclaw/README.md). `python3 skills/omicsclaw/check_local_assets.py` lists the missing local paths.
+
 ## Skill Format
 
-Each skill is a self-contained folder with a `SKILL.md` file defining domain knowledge, tool usage, and expected outputs. Compatible with any Claude-based agent framework supporting the `SKILL.md` convention.
+Each skill is a folder with a `SKILL.md` file defining domain knowledge, tool usage, and expected outputs. Compatible with any Claude-based agent framework supporting the `SKILL.md` convention. OmicsClaw is the exception: those entries require the upstream repository described above.
 
 ```
 skills/
@@ -894,7 +896,9 @@ git clone https://github.com/BioTender-max/awesome-bio-agent-skills.git
 cp -r awesome-bio-agent-skills/skills/* /path/to/your/agent/skills/
 ```
 
-A machine-readable index of all 1,677 in-repo skills is available in [`bioskill_index_v3.csv`](bioskill_index_v3.csv). The headline count above also includes the externally linked NVIDIA BioNeMo (17) and Claude Science (29) skills.
+Copying `skills/omicsclaw/` does not install runnable OmicsClaw workflows. For those 28 skills, clone [TianGzlab/OmicsClaw](https://github.com/TianGzlab/OmicsClaw) at `90a3bec3e6549bc33dddbf67e4b23869736c49d1` and follow [`skills/omicsclaw/README.md`](skills/omicsclaw/README.md).
+
+A machine-readable index of all 1,677 in-repo skills is available in [`bioskill_index_v3.csv`](bioskill_index_v3.csv). The headline count above also includes the externally linked NVIDIA BioNeMo (17) and Claude Science (29) skills. OmicsClaw index descriptions note that the upstream repository is required.
 
 
 ---

@@ -16,7 +16,7 @@ Tests all core capabilities:
 11. Cell type annotation
 12. Enrichment integration
 13. Report generation
-14. BixBench-style question patterns
+14. question patterns
 """
 
 import sys
@@ -368,7 +368,7 @@ def test_pca():
            total_var > 0 and total_var <= 1.01,
            f"PC1: {var_ratio[0]*100:.2f}%, Total: {total_var*100:.2f}%")
 
-    # Test 3.3: Manual PCA with sklearn (bix-27 pattern)
+    # Test 3.3: Manual PCA with sklearn
     from sklearn.decomposition import PCA as skPCA
 
     df = pd.DataFrame(
@@ -549,14 +549,14 @@ def test_differential_expression():
            len(per_ct_results) >= 2,
            f"Cell types analyzed: {len(per_ct_results)}, DEGs: {per_ct_results}")
 
-    # Test 5.4: Identify cell type with most DEGs (bix-33 pattern)
+    # Test 5.4: Identify cell type with most DEGs
     if per_ct_results:
         top_ct = max(per_ct_results, key=per_ct_results.get)
-        record("Cell type with most DEGs (bix-33 pattern)",
+        record("Cell type with most DEGs",
                top_ct is not None,
                f"Top cell type: {top_ct} ({per_ct_results[top_ct]} DEGs)")
 
-    # Test 5.5: Check specific gene across cell types (bix-33-q6 pattern)
+    # Test 5.5: Check specific gene across cell types
     gene_to_check = 'Gene_0000'
     ct_with_sig = 0
     for ct in cell_types:
@@ -637,7 +637,7 @@ def test_correlation_analysis():
            isinstance(r, float) and isinstance(p, float),
            f"r = {r:.6f}, p = {p:.2e}")
 
-    # Test 6.2: Per-cell-type correlation (bix-22 pattern)
+    # Test 6.2: Per-cell-type correlation
     ct_correlations = {}
     for ct in ['CD4', 'CD8', 'CD14', 'CD19']:
         mask = np.array(cell_types) == ct
@@ -645,13 +645,13 @@ def test_correlation_analysis():
         r_ct, p_ct = stats.pearsonr(gene_lengths, ct_expr)
         ct_correlations[ct] = {'r': r_ct, 'p': p_ct}
 
-    record("Per-cell-type Pearson correlation (bix-22 pattern)",
+    record("Per-cell-type Pearson correlation",
            len(ct_correlations) == 4,
            f"Correlations: " + ", ".join(f"{ct}: r={v['r']:.4f}" for ct, v in ct_correlations.items()))
 
-    # Test 6.3: Find cell type with weakest correlation (bix-22-q1 pattern)
+    # Test 6.3: Find cell type with weakest correlation
     weakest_ct = min(ct_correlations, key=lambda x: abs(ct_correlations[x]['r']))
-    record("Weakest correlation cell type (bix-22-q1 pattern)",
+    record("Weakest correlation cell type",
            weakest_ct in ['CD4', 'CD8', 'CD14', 'CD19'],
            f"Weakest: {weakest_ct} (r = {ct_correlations[weakest_ct]['r']:.6f})")
 
@@ -679,7 +679,7 @@ def test_statistical_comparisons():
     from scipy import stats
     from statsmodels.stats.multitest import multipletests
 
-    # Test 7.1: Two-sample t-test (bix-31 pattern)
+    # Test 7.1: Two-sample t-test
     np.random.seed(42)
     group1 = np.random.normal(2.0, 1.0, 100)  # CD4/CD8 LFCs
     group2 = np.random.normal(0.5, 1.0, 150)  # Other cell type LFCs
@@ -695,7 +695,7 @@ def test_statistical_comparisons():
            isinstance(t_welch, float),
            f"t = {t_welch:.2f}, p = {p_welch:.4e}")
 
-    # Test 7.3: One-way ANOVA (bix-36 pattern)
+    # Test 7.3: One-way ANOVA
     groups = {
         'CD4': np.random.normal(5, 1, 30),
         'CD8': np.random.normal(5.1, 1.1, 30),
@@ -703,7 +703,7 @@ def test_statistical_comparisons():
         'CD19': np.random.normal(5.2, 1.0, 30),
     }
     f_stat, p_anova = stats.f_oneway(*groups.values())
-    record("One-way ANOVA (bix-36 pattern)",
+    record("One-way ANOVA",
            isinstance(f_stat, float) and isinstance(p_anova, float),
            f"F = {f_stat:.4f}, p = {p_anova:.4e}")
 
@@ -738,14 +738,14 @@ def test_statistical_comparisons():
            np.isfinite(lfc).all(),
            f"LFCs: {lfc.round(3)}")
 
-    # Test 7.8: Median fold change (bix-36-q3 pattern)
+    # Test 7.8: Median fold change
     fc_values = np.random.normal(0, 0.5, 175)  # simulating log2FC of miRNAs
     median_fc = np.median(fc_values)
-    record("Median log2 fold change (bix-36-q3 pattern)",
+    record("Median log2 fold change",
            isinstance(median_fc, float),
            f"Median log2FC = {median_fc:.4f}")
 
-    # Test 7.9: Distribution shape assessment (bix-36-q5 pattern)
+    # Test 7.9: Distribution shape assessment
     from scipy.stats import shapiro
     stat_shapiro, p_shapiro = shapiro(fc_values[:50])  # Shapiro limited to 5000
     is_normal = p_shapiro > 0.05
@@ -764,7 +764,7 @@ def test_fold_change_and_de_comparison():
 
     np.random.seed(42)
 
-    # Simulate sex-specific DE in different cell types (bix-31 pattern)
+    # Simulate sex-specific DE in different cell types
     n_genes = 500
     gene_names = [f'Gene_{i:04d}' for i in range(n_genes)]
 
@@ -773,49 +773,49 @@ def test_fold_change_and_de_comparison():
     # Other cells: smaller sex differences
     lfc_other = np.random.normal(0.0, 0.4, n_genes)
 
-    # Test 8.1: Compare LFCs between cell type groups (bix-31-q1 pattern)
+    # Test 8.1: Compare LFCs between cell type groups
     t_stat, p_val = stats.ttest_ind(lfc_cd4cd8, lfc_other)
-    record("T-test comparing LFCs between cell type groups (bix-31-q1)",
+    record("T-test comparing LFCs between cell type groups",
            abs(t_stat) > 1.0,  # Should see clear difference
            f"t = {t_stat:.2f}, p = {p_val:.4e}")
 
-    # Test 8.2: Filter DEGs by thresholds (bix-31-q3 pattern)
+    # Test 8.2: Filter DEGs by thresholds
     padj = np.random.uniform(0, 1, n_genes)
     padj[:100] = np.random.uniform(0, 0.04, 100)  # 100 truly significant
     basemean = np.random.lognormal(3, 1, n_genes)
 
     sig_mask = (padj < 0.05) & (np.abs(lfc_cd4cd8) > 0.5) & (basemean > 10)
     n_sig = sig_mask.sum()
-    record("DEG filtering (padj + lfc + baseMean, bix-31-q3)",
+    record("DEG filtering (padj + lfc + baseMean, )",
            n_sig > 0,
            f"{n_sig} DEGs passing all filters")
 
-    # Test 8.3: Welch's t-test protein-coding vs non-protein-coding (bix-31-q4)
+    # Test 8.3: Welch's t-test protein-coding vs non-protein-coding
     gene_types = ['protein_coding'] * 400 + ['lncRNA'] * 100
     lfc_pc = lfc_cd4cd8[:400]
     lfc_nc = lfc_cd4cd8[400:]
     t_welch, p_welch = stats.ttest_ind(lfc_pc, lfc_nc, equal_var=False)
-    record("Welch's t-test protein-coding vs non-coding (bix-31-q4)",
+    record("Welch's t-test protein-coding vs non-coding",
            isinstance(t_welch, float),
            f"t = {t_welch:.4f}, p = {p_welch:.4e}")
 
-    # Test 8.4: Specific gene fold change (bix-31-q2 pattern)
+    # Test 8.4: Specific gene fold change
     gene_idx = gene_names.index('Gene_0100')
     specific_lfc = lfc_cd4cd8[gene_idx]
-    record("Specific gene LFC extraction (bix-31-q2)",
+    record("Specific gene LFC extraction",
            isinstance(specific_lfc, float),
            f"Gene_0100 log2FC = {specific_lfc:.4f}")
 
 
 def test_mirna_analysis():
-    """Test miRNA expression analysis patterns (bix-36)."""
-    print("\n=== Test Group 9: miRNA Analysis (bix-36 pattern) ===")
+    """Test miRNA expression analysis patterns."""
+    print("\n=== Test Group 9: miRNA Analysis ===")
 
     from scipy import stats
 
     df_mirna, meta = generate_mirna_data()
 
-    # Test 9.1: ANOVA across cell types excluding PBMCs (bix-36-q1)
+    # Test 9.1: ANOVA across cell types excluding PBMCs
     meta_no_pbmc = meta[meta['cell_type'] != 'PBMC']
     df_no_pbmc = df_mirna.loc[meta_no_pbmc.index]
 
@@ -828,11 +828,11 @@ def test_mirna_analysis():
         groups_dict[ct] = mean_expr[ct_samples].values
 
     f_stat, p_val = stats.f_oneway(*groups_dict.values())
-    record("ANOVA miRNA expression across cell types (bix-36-q1)",
+    record("ANOVA miRNA expression across cell types",
            isinstance(f_stat, float),
            f"F = {f_stat:.4f}, p = {p_val:.4e}")
 
-    # Test 9.2: Median log2 fold change between two cell types (bix-36-q3)
+    # Test 9.2: Median log2 fold change between two cell types
     cd14_samples = meta[meta['cell_type'] == 'CD14'].index
     cd19_samples = meta[meta['cell_type'] == 'CD19'].index
 
@@ -841,11 +841,11 @@ def test_mirna_analysis():
 
     lfc = np.log2((mean_cd14 + 1) / (mean_cd19 + 1))
     median_lfc = lfc.median()
-    record("Median log2FC between CD14 and CD19 (bix-36-q3)",
+    record("Median log2FC between CD14 and CD19",
            isinstance(median_lfc, (float, np.floating)),
            f"Median log2FC = {median_lfc:.4f}")
 
-    # Test 9.3: ANOVA on log2FC (bix-36-q4)
+    # Test 9.3: ANOVA on log2FC
     # Compute pairwise log2FC for each miRNA across cell types
     cell_types_no_pbmc = [ct for ct in meta['cell_type'].unique() if ct != 'PBMC']
     all_lfcs = {}
@@ -861,11 +861,11 @@ def test_mirna_analysis():
         lfc_groups[ct] = np.log2((all_lfcs[ct] + 1) / (overall_mean + 1))
 
     f_lfc, p_lfc = stats.f_oneway(*lfc_groups.values())
-    record("ANOVA on log2FC across cell types (bix-36-q4)",
+    record("ANOVA on log2FC across cell types",
            isinstance(f_lfc, float),
            f"F = {f_lfc:.4f}, p = {p_lfc:.4e}")
 
-    # Test 9.4: Distribution shape of log2FC (bix-36-q5)
+    # Test 9.4: Distribution shape of log2FC
     all_lfc_values = np.concatenate(list(lfc_groups.values()))
     skewness = stats.skew(all_lfc_values)
     _, p_norm = stats.shapiro(all_lfc_values[:5000])  # Shapiro limit
@@ -879,7 +879,7 @@ def test_mirna_analysis():
     else:
         shape = "Approximately normal"
 
-    record("Log2FC distribution shape (bix-36-q5)",
+    record("Log2FC distribution shape",
            shape is not None,
            f"Skewness = {skewness:.4f}, Shape: {shape}")
 
