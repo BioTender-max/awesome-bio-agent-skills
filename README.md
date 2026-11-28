@@ -875,7 +875,7 @@ This collection aggregates and deduplicates skills from the following open-sourc
 | [JimLiu/science-skills](https://github.com/JimLiu/science-skills) | 29 | Reverse-engineered Claude Science built-in skills: structure prediction, design, genomics, single-cell, literature, and compute. |
 | [BioTender-max/awesome-bio-agent-skills](https://github.com/BioTender-max/awesome-bio-agent-skills) | 2 | First-party skills: the collection hub, and deep-research-adapted (Apache-2.0 derivative of google-gemini/demolab; not CC0). |
 
-OmicsClaw rows above are not standalone installs. `skills/omicsclaw/` contains each skill's `SKILL.md` and not the `scripts/`, `knowledge_base/`, or `references/` files those documents tell an agent to run. Clone [TianGzlab/OmicsClaw](https://github.com/TianGzlab/OmicsClaw) at the commit in [`skills/omicsclaw/README.md`](skills/omicsclaw/README.md). `python3 skills/omicsclaw/check_local_assets.py` lists the missing local paths.
+OmicsClaw rows above are not standalone installs. `skills/omicsclaw/` contains each skill's `SKILL.md` and not the `scripts/`, `knowledge_base/`, or `references/` files those documents tell an agent to run. Clone TianGzlab/OmicsClaw (linked in the table) at the commit in [`skills/omicsclaw/README.md`](skills/omicsclaw/README.md). `python3 skills/omicsclaw/check_local_assets.py` lists the missing local paths.
 
 ## Skill Format
 
@@ -896,7 +896,7 @@ git clone https://github.com/BioTender-max/awesome-bio-agent-skills.git
 cp -r awesome-bio-agent-skills/skills/* /path/to/your/agent/skills/
 ```
 
-Copying `skills/omicsclaw/` does not install runnable OmicsClaw workflows. For those 28 skills, clone [TianGzlab/OmicsClaw](https://github.com/TianGzlab/OmicsClaw) at `90a3bec3e6549bc33dddbf67e4b23869736c49d1` and follow [`skills/omicsclaw/README.md`](skills/omicsclaw/README.md).
+Copying `skills/omicsclaw/` does not install runnable OmicsClaw workflows. For those 28 skills, clone TianGzlab/OmicsClaw at `90a3bec3e6549bc33dddbf67e4b23869736c49d1` and follow `skills/omicsclaw/README.md`.
 
 A machine-readable index of all 1,677 in-repo skills is available in [`bioskill_index_v3.csv`](bioskill_index_v3.csv). The headline count above also includes the externally linked NVIDIA BioNeMo (17) and Claude Science (29) skills. OmicsClaw index descriptions note that the upstream repository is required.
 
