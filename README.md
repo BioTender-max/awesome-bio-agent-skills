@@ -7,7 +7,7 @@
 <div align="center">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Skills](https://img.shields.io/badge/skills-1%2C722-22d3ee?style=flat-square)](https://github.com/BioTender-max/awesome-bio-agent-skills/blob/main/bioskill_index_v3.csv)
+[![Skills](https://img.shields.io/badge/skills-1%2C723-22d3ee?style=flat-square)](https://github.com/BioTender-max/awesome-bio-agent-skills/blob/main/bioskill_index_v3.csv)
 [![Categories](https://img.shields.io/badge/categories-16-818cf8?style=flat-square)](#contents)
 [![Sources](https://img.shields.io/badge/sources-22_repos-34d399?style=flat-square)](#sources)
 [![License](https://img.shields.io/badge/license-CC0-f59e0b?style=flat-square)](LICENSE)
@@ -41,7 +41,7 @@ bioskill install
 
 Now tracking NVIDIA BioNeMo Agent Toolkit, Claude Science built-in skills, and the emerging ecosystem of agent-callable tools for life sciences.
 
-1,722 deduplicated skills from 22 open-source repositories, organized into 16 categories. Each skill is a self-contained `SKILL.md` folder compatible with Claude-based agent frameworks ([OpenClaw](https://github.com/openclaw/openclaw), [NanoClaw](https://github.com/qwibitai/nanoclaw), [Biomni](https://github.com/Phylo-AI/biomni)).
+1,723 deduplicated skills from 22 open-source repositories, organized into 16 categories. Each skill is a self-contained `SKILL.md` folder compatible with Claude-based agent frameworks ([OpenClaw](https://github.com/openclaw/openclaw), [NanoClaw](https://github.com/qwibitai/nanoclaw), [Biomni](https://github.com/Phylo-AI/biomni)).
 
 ---
 
@@ -247,10 +247,10 @@ BioTender is a Chinese AI-for-Biology intelligence and media platform covering p
 ---
 ## Biology and AI
 
-> 236 skills — medical AI, clinical decision support, drug discovery, general biological tools.
+> 237 skills — medical AI, clinical decision support, drug discovery, general biological tools.
 
 <details>
-<summary>View all 236 skills</summary>
+<summary>View all 237 skills</summary>
 
 | Skill | Source | Description |
 |-------|--------|-------------|
@@ -276,6 +276,7 @@ BioTender is a Chinese AI-for-Biology intelligence and media platform covering p
 | [crisis-response-protocol](skills/openclaw/crisis-response-protocol/) | openclaw | Handle mental health crisis situations in AI coaching safely. Use when implementing crisis detection, safety protocols, emergency escalation, or su... |
 | [crispr-guide-design](skills/openclaw/crispr-guide-design/) | openclaw | Guide foundry |
 | [data-transform](skills/openclaw/data-transform/) | openclaw | Transform, clean, reshape, and preprocess data using pandas and numpy. Works with ANY LLM provider (GPT, Gemini, Claude, etc.). |
+| [deep-research-adapted](skills/bio-agent-skills-hub/deep-research-adapted/) | bio-agent-skills-hub | Use when researching a complex or multi-angle topic that needs parallel investigation, primary-source checks, and a cited report. Do not use for si... |
 | [differentiation-schemes](skills/openclaw/differentiation-schemes/) | openclaw | Select and apply numerical differentiation schemes for PDE/ODE discretization. Use when choosing finite difference/volume/spectral schemes, buildin... |
 | [dispatching-parallel-agents](skills/openclaw/dispatching-parallel-agents/) | openclaw | Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies |
 | [emergency-card](skills/openclaw/emergency-card/) | openclaw | 生成紧急情况下快速访问的医疗信息摘要卡片。当用户需要旅行、就诊准备、紧急情况或询问"紧急信息"、"医疗卡片"、"急救信息"时使用此技能。提取关键信息（过敏、用药、急症、植入物），支持多格式输出（JSON、文本、二维码），用于急救或快速就医。 |
@@ -872,7 +873,7 @@ This collection aggregates and deduplicates skills from the following open-sourc
 | [ArcInstitute/SRAgent](https://github.com/ArcInstitute/SRAgent) | 1 | Intelligent SRA and GEO dataset retrieval. |
 | [NVIDIA-BioNeMo/bionemo-agent-toolkit](https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit) | 17 | Official NVIDIA BioNeMo NIM skills: Boltz-2, DiffDock, OpenFold2/3, RFdiffusion, ProteinMPNN, GenMol, Evo2, MolMIM, Parabricks. |
 | [JimLiu/science-skills](https://github.com/JimLiu/science-skills) | 29 | Reverse-engineered Claude Science built-in skills: structure prediction, design, genomics, single-cell, literature, and compute. |
-| [BioTender-max/awesome-bio-agent-skills](https://github.com/BioTender-max/awesome-bio-agent-skills) | 1 | Self-referential hub skill that indexes this collection (browse & install entry point). |
+| [BioTender-max/awesome-bio-agent-skills](https://github.com/BioTender-max/awesome-bio-agent-skills) | 2 | First-party skills: the collection hub, and deep-research-adapted (Apache-2.0 derivative of google-gemini/demolab; not CC0). |
 
 ## Skill Format
 
@@ -893,7 +894,7 @@ git clone https://github.com/BioTender-max/awesome-bio-agent-skills.git
 cp -r awesome-bio-agent-skills/skills/* /path/to/your/agent/skills/
 ```
 
-A machine-readable index of all 1,693 skills is available in [`bioskill_index_v3.csv`](bioskill_index_v3.csv).
+A machine-readable index of all 1,677 in-repo skills is available in [`bioskill_index_v3.csv`](bioskill_index_v3.csv). The headline count above also includes the externally linked NVIDIA BioNeMo (17) and Claude Science (29) skills.
 
 
 ---
