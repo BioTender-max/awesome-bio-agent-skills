@@ -38,7 +38,7 @@ tooluniverse-statistical-modeling/
 │   ├── ordinal_logistic.md           (422 lines) ⭐ Ordinal logit guide
 │   ├── cox_regression.md             (485 lines) ⭐ Survival analysis guide
 │   ├── linear_models.md              (419 lines) ⭐ OLS & mixed-effects
-│   ├── bixbench_patterns.md          (505 lines) ⭐ 15 question patterns
+│   ├── common_patterns.md          (505 lines) ⭐ 15 question patterns
 │   └── troubleshooting.md            (552 lines) ⭐ Diagnostic issues
 │
 └── scripts/                          (823 lines total)
@@ -65,13 +65,13 @@ Clear visual guide for choosing the right model based on outcome type:
 
 ### 3. Quick Reference Tables
 - When to use statsmodels vs scikit-learn
-- Common BixBench patterns (quick lookup)
+- Common analysis patterns (quick lookup)
 - Model type by outcome type
 
 ### 4. Clear Navigation
 Direct links to detailed references for deep dives:
 - See `references/logistic_regression.md` for full guide
-- See `references/bixbench_patterns.md` for 15 patterns
+- See `references/common_patterns.md` for 15 patterns
 - See `references/troubleshooting.md` for diagnostics
 
 ## Reference Guides (6 files, 2,762 lines)
@@ -97,7 +97,7 @@ Direct links to detailed references for deep dives:
 - Testing proportional odds assumption (Brant test)
 - What to do if assumption violated
 - Complete COVID-19 severity example
-- BixBench question pattern
+- analysis question pattern
 - Common issues and solutions
 - Reporting template
 
@@ -131,8 +131,8 @@ Direct links to detailed references for deep dives:
 - Polynomial and spline models
 - Reporting template
 
-### 5. bixbench_patterns.md (505 lines)
-**15 common BixBench question patterns with solutions**
+### 5. common_patterns.md (505 lines)
+**15 common question patterns with solutions**
 
 Pattern categories:
 1. Odds ratio from binary logistic
@@ -236,9 +236,9 @@ Output:
 - **Before**: Single massive file hard to update
 - **After**: Modular structure - update one section without affecting others
 
-### 4. BixBench Focus
+### 4. Focus
 - **Before**: Examples scattered throughout
-- **After**: Dedicated `bixbench_patterns.md` with 15 common question types
+- **After**: Dedicated `common_patterns.md` with 15 common question types
 
 ### 5. Practical Tools
 - **Before**: Only conceptual documentation
@@ -257,7 +257,7 @@ Output:
 | Ordinal examples | ~150 | 422 | references/ordinal_logistic.md |
 | Cox examples | ~250 | 485 | references/cox_regression.md |
 | Linear/LMM | ~200 | 419 | references/linear_models.md |
-| BixBench patterns | ~300 | 505 | references/bixbench_patterns.md |
+| analysis patterns | ~300 | 505 | references/common_patterns.md |
 | Diagnostics | ~235 | 552 | references/troubleshooting.md |
 | Utility scripts | 0 | 823 | scripts/*.py |
 | **Total** | **1,335** | **3,994** | All files |
@@ -322,12 +322,12 @@ print(table)  # Markdown table ready for papers
 - ✅ Clear 3-phase workflow
 - ✅ Comprehensive reference library
 - ✅ Practical utility scripts
-- ✅ BixBench pattern guide
+- ✅ analysis pattern guide
 - ✅ Troubleshooting reference
 
 ### Quality Goals
 - ✅ Every code example is complete and runnable
-- ✅ All 15 BixBench patterns have solutions
+- ✅ All 15 analysis patterns have solutions
 - ✅ Diagnostic scripts automate common checks
 - ✅ Formatting scripts produce publication-ready tables
 - ✅ Troubleshooting guide covers 12 common issues
@@ -347,7 +347,7 @@ Kept existing files for compatibility:
 Potential future enhancements:
 1. Add visualization scripts (plot_diagnostics.py)
 2. Create Jupyter notebook examples
-3. Add more BixBench patterns as discovered
+3. Add more analysis patterns as discovered
 4. Expand troubleshooting with real-world cases
 5. Create video tutorials for complex topics
 
@@ -357,7 +357,7 @@ Potential future enhancements:
 ✅ **Expanded total content by 199%** (1,335 → 3,994 lines with better organization)
 ✅ **Created 6 comprehensive reference guides** (2,762 lines)
 ✅ **Built 2 reusable utility scripts** (823 lines)
-✅ **Documented 15 BixBench patterns** with complete solutions
+✅ **Documented 15 analysis patterns** with complete solutions
 ✅ **Covered 12 troubleshooting scenarios** with multiple solutions each
 ✅ **Follows skill-creator standards** (protein-interactions pattern)
 
@@ -368,7 +368,7 @@ The statistical modeling skill has been successfully redesigned to be:
 - **More comprehensive** - 2,762 lines of detailed references
 - **More practical** - 823 lines of reusable scripts
 - **Better organized** - Clear file structure with focused topics
-- **BixBench-ready** - 15 common patterns with solutions
+- **-ready** - 15 common patterns with solutions
 - **Production-ready** - Automated diagnostics and formatting tools
 
 The redesign achieves the goal of reducing SKILL.md to 300-400 lines while actually expanding and improving the overall content through better organization and modularization.

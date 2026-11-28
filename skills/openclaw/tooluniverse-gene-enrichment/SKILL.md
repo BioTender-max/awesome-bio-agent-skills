@@ -303,7 +303,7 @@ Flow: Convert to ranked Series → gseapy GSEA (GO + KEGG + MSigDB) →
 Use: When you have fold-changes or other ranking metric
 ```
 
-### Pattern 3: BixBench Enrichment Question
+### Pattern 3: Enrichment Question
 ```
 Input: Specific question about enrichment (e.g., "What is the adjusted p-val for neutrophil activation?")
 Flow: Parse question for gene list and library → Run gseapy with exact library →

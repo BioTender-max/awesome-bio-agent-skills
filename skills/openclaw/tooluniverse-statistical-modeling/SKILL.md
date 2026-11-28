@@ -1,6 +1,6 @@
 ---
 name: tooluniverse-statistical-modeling
-description: Perform statistical modeling and regression analysis on biomedical datasets. Supports linear regression, logistic regression (binary/ordinal/multinomial), mixed-effects models, Cox proportional hazards survival analysis, Kaplan-Meier estimation, and comprehensive model diagnostics. Extracts odds ratios, hazard ratios, confidence intervals, p-values, and effect sizes. Designed to solve BixBench statistical reasoning questions involving clinical/experimental data. Use when asked to fit regression models, compute odds ratios, perform survival analysis, run statistical tests, or interpret model coefficients from provided data.
+description: Perform statistical modeling and regression analysis on biomedical datasets. Supports linear regression, logistic regression (binary/ordinal/multinomial), mixed-effects models, Cox proportional hazards survival analysis, Kaplan-Meier estimation, and comprehensive model diagnostics. Extracts odds ratios, hazard ratios, confidence intervals, p-values, and effect sizes. Designed for statistical reasoning on clinical and experimental data. Use when asked to fit regression models, compute odds ratios, perform survival analysis, run statistical tests, or interpret model coefficients from provided data.
 ---
 
 # Statistical Modeling for Biomedical Data Analysis
@@ -111,9 +111,9 @@ Before any analysis, verify what you're actually predicting:
 3. **Match question to data** - Find the column that matches the described outcome
 4. **Verify outcome exists** - Don't create outcome variables from predictors
 
-**Common mistake (bix-51-q3 example)**:
-- ❌ Question mentions "obesity" → Assumed outcome = BMI ≥ 30 (circular logic with BMI predictor)
-- ✅ Read full question → Actual outcome = treatment response (PR vs non-PR)
+**Common mistake**:
+- Do not invent an outcome from a keyword in the question, such as turning a mentioned condition into a threshold on a covariate.
+- Read the full question and confirm the outcome column is already in the table before fitting.
 - **Always check data columns first**: `print(df.columns.tolist())`
 
 ```python
@@ -286,20 +286,12 @@ for feature in expression_matrix.index:  # For each gene/miRNA/metabolite
     if not np.isnan(f_stat):
         per_feature_f_stats.append((feature, f_stat))
 
-# Summary statistics
+# Summary statistics across features
 f_values = [f for _, f in per_feature_f_stats]
 print(f"Per-feature F-statistics:")
 print(f"  Median: {np.median(f_values):.4f}")
 print(f"  Mean: {np.mean(f_values):.4f}")
 print(f"  Range: [{np.min(f_values):.4f}, {np.max(f_values):.4f}]")
-
-# Find features in specific range (e.g., 0.76-0.78)
-target_features = [(name, f) for name, f in per_feature_f_stats
-                   if 0.76 <= f <= 0.78]
-if target_features:
-    print(f"Features with F ∈ [0.76, 0.78]: {len(target_features)}")
-    for name, f_val in target_features:
-        print(f"  {name}: F = {f_val:.6f}")
 ```
 
 **Key Differences**:
@@ -308,15 +300,9 @@ if target_features:
 |--------|---------------------|------------------------|
 | **Interpretation** | Overall expression difference | Feature-specific differences |
 | **Result** | 1 F-statistic | N F-statistics (N = # features) |
-| **Typical value** | Very large (e.g., 153.8) | Small to large (e.g., 0.1 to 100+) |
+| **Typical value** | One overall statistic, often large | One statistic per feature |
 | **Use case** | Global effect size | Gene/biomarker discovery |
 | **Common in** | Rarely used | **Genomics, proteomics, metabolomics** ⭐ |
-
-**Real-world example (BixBench bix-36-q1)**:
-- Question: "What is the F-statistic comparing miRNA expression across immune cell types?"
-- Expected: 0.76-0.78
-- Method A (aggregate): 153.836 ❌ **WRONG**
-- Method B (per-miRNA): Found 2 miRNAs with F ∈ [0.76, 0.78] ✅ **CORRECT**
 
 **Default assumption for gene expression data**: Use **Method B (per-feature)**
 
@@ -382,7 +368,7 @@ def interpret_odds_ratio(or_val, ci_lower, ci_upper, p_value):
     return f"{direction} (OR={or_val:.4f}, 95% CI [{ci_lower:.4f}, {ci_upper:.4f}], p={p_value:.6f}, {sig})"
 ```
 
-## Common BixBench Patterns
+## Common analysis patterns
 
 ### Pattern 1: Odds Ratio from Ordinal Regression
 
@@ -453,7 +439,7 @@ print(f"Interaction OR: {interaction_or:.4f}")
 
 **Critical**: For gene expression data, default to per-feature ANOVA. Aggregate ANOVA gives F-statistics ~200× larger and is rarely correct.
 
-See `references/bixbench_patterns.md` for 15+ question patterns.
+See `references/common_patterns.md` for 15+ question patterns.
 
 ## Statsmodels vs Scikit-learn
 
@@ -465,7 +451,7 @@ See `references/bixbench_patterns.md` for 15+ question patterns.
 | **Regularization** (LASSO, Ridge) | **scikit-learn** | Better optimization |
 | **Survival analysis** | **lifelines** | Specialized library |
 
-**General rule**: Use statsmodels for BixBench questions (they ask for p-values, ORs, HRs).
+**General rule**: Use statsmodels for analysis questions (they ask for p-values, ORs, HRs).
 
 ## Python Package Requirements
 
@@ -492,7 +478,7 @@ tooluniverse-statistical-modeling/
 │   ├── ordinal_logistic.md           # Ordinal logit guide
 │   ├── cox_regression.md             # Survival analysis guide
 │   ├── linear_models.md              # OLS and mixed-effects
-│   ├── bixbench_patterns.md          # 15+ question patterns
+│   ├── common_patterns.md          # 15+ question patterns
 │   └── troubleshooting.md            # Diagnostic issues
 └── scripts/
     ├── format_statistical_output.py  # Format results for reporting
@@ -553,5 +539,5 @@ For detailed examples and troubleshooting:
 - **Ordinal models**: `references/ordinal_logistic.md`
 - **Survival analysis**: `references/cox_regression.md`
 - **Linear/mixed models**: `references/linear_models.md`
-- **BixBench patterns**: `references/bixbench_patterns.md`
+- **Question patterns**: `references/common_patterns.md`
 - **Diagnostics**: `references/troubleshooting.md`

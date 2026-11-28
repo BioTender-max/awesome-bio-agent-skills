@@ -7,6 +7,8 @@ detailed-description: "Analyze clinical survival outcomes using Kaplan-Meier est
 starting-prompt: Run a survival analysis on breast cancer clinical data to identify prognostic factors and stratify patients by risk. Generate a PDF report with an intro, methods, results, conclusions and figures from all of the analyses you perform.
 ---
 
+> **Requires the full OmicsClaw repository.** This folder is the skill text only. `scripts/`, `knowledge_base/`, and `references/` named below are not in this collection. Clone https://github.com/TianGzlab/OmicsClaw at `90a3bec3e6549bc33dddbf67e4b23869736c49d1` and run from that checkout. Details: `../README.md`.
+
 # Clinical Survival & Outcome Analysis
 
 Kaplan-Meier survival estimation, Cox proportional hazards regression, and risk stratification for clinical and real-world evidence (RWE) datasets.

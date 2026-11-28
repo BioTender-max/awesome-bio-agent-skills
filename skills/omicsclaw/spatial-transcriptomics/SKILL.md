@@ -7,6 +7,8 @@ detailed-description: "Complete spatial transcriptomics analysis for 10x Visium 
 starting-prompt: Analyze spatial transcriptomics data from a 10x Visium experiment to identify spatially variable genes and tissue domains.
 ---
 
+> **Requires the full OmicsClaw repository.** This folder is the skill text only. `scripts/`, `knowledge_base/`, and `references/` named below are not in this collection. Clone https://github.com/TianGzlab/OmicsClaw at `90a3bec3e6549bc33dddbf67e4b23869736c49d1` and run from that checkout. Details: `../README.md`.
+
 # Spatial Transcriptomics Visium Analysis
 
 ## When to Use This Skill

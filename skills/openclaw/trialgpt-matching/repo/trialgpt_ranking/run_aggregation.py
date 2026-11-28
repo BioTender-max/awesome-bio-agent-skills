@@ -14,7 +14,6 @@ __author__ = "qiao"
 Using GPT to aggregate the scores by itself.
 """
 
-from beir.datasets.data_loader import GenericDataLoader
 import json
 from nltk.tokenize import sent_tokenize
 import os
@@ -34,8 +33,14 @@ if __name__ == "__main__":
 	# loading the trial2info dict
 	trial2info = json.load(open("dataset/trial_info.json"))
 	
-	# loading the patient info
-	_, queries, _ = GenericDataLoader(data_folder=f"dataset/{corpus}/").load(split="test")
+	# Patient notes live in queries.jsonl. Test-set relevance labels are not included.
+	queries = {}
+	with open(f"dataset/{corpus}/queries.jsonl") as query_file:
+		for line in query_file:
+			if not line.strip():
+				continue
+			entry = json.loads(line)
+			queries[entry["_id"]] = entry["text"]
 	
 	# output file path
 	output_path = f"results/aggregation_results_{corpus}_{model}.json"

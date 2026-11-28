@@ -1746,7 +1746,7 @@ def test_73_scipy_integration():
 
 
 def test_74_output_rounding():
-    """Test various rounding patterns used in BixBench answers."""
+    """Test common rounding patterns."""
     # 4 decimal places (PhyKIT default)
     assert round(0.05012345, 4) == 0.0501
 
@@ -1842,7 +1842,7 @@ def test_79_tree_number_of_taxa():
 
 
 def test_80_batch_treeness_rcv_with_filter():
-    """Test batch treeness/RCV with gap filtering (BixBench bix-25 pattern)."""
+    """Test batch treeness/RCV with gap filtering."""
     tmpdir = create_test_data_dir()
     fungi_genes = discover_gene_files(os.path.join(tmpdir, "fungi"))
 

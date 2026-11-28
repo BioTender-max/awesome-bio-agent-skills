@@ -1,6 +1,6 @@
 # tooluniverse-image-analysis
 
-Production-ready microscopy image analysis and quantitative imaging data skill for BixBench. Analyzes ImageJ/CellProfiler measurement outputs (area, circularity, intensity, cell counts) with statistical testing, regression modeling, and multiple comparisons. Now with progressive disclosure structure for better usability.
+Production-ready microscopy image analysis and quantitative imaging data skill. Analyzes ImageJ/CellProfiler measurement outputs (area, circularity, intensity, cell counts) with statistical testing, regression modeling, and multiple comparisons. Now with progressive disclosure structure for better usability.
 
 ---
 
@@ -10,19 +10,6 @@ Production-ready microscopy image analysis and quantitative imaging data skill f
 - **Main Documentation**: [SKILL.md](SKILL.md)
 - **Detailed References**: [references/](references/)
 - **Example Scripts**: [scripts/](scripts/)
-
----
-
-## Coverage
-
-**21 BixBench questions** across 4 projects with **100% pass rate**:
-
-| Project | Questions | Topics |
-|---------|-----------|--------|
-| bix-18 | 5 | Colony morphometry, area/circularity summaries, SEM, percent reduction |
-| bix-19 | 5 | Cell counting stats: Cohen's d, Shapiro-Wilk, ANOVA, power analysis |
-| bix-41 | 4 | Dunnett's test, co-culture comparison, similarity matching |
-| bix-54 | 7 | Polynomial regression, natural spline, model comparison, peak prediction |
 
 ---
 
@@ -180,22 +167,12 @@ See: [references/image_processing.md](references/image_processing.md) "Library S
 
 ### Matching R Statistical Functions
 
-Some BixBench questions use R. Python equivalents:
+When a published analysis used R, these Python equivalents apply:
 - **R's Dunnett**: `scipy.stats.dunnett()` (scipy ≥ 1.10)
 - **R's ns() spline**: `patsy.cr()` with explicit quantile knots
 - **R's ANOVA**: `statsmodels.formula.api.ols()` + `sm.stats.anova_lm()`
 
 See: [references/statistical_analysis.md](references/statistical_analysis.md)
-
----
-
-## Testing
-
-```bash
-python test_image_analysis.py
-```
-
-All 21 tests pass with exact matches to BixBench expected answers.
 
 ---
 
@@ -206,7 +183,6 @@ tooluniverse-image-analysis/
 ├── SKILL.md                    # Main documentation (439 lines, down from 1120)
 ├── QUICK_START.md              # Quick examples and navigation
 ├── README.md                   # This file
-├── test_image_analysis.py      # Test suite (21 tests)
 ├── references/                 # Detailed reference guides
 │   ├── statistical_analysis.md
 │   ├── cell_counting.md

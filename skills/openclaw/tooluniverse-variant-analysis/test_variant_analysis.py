@@ -3,7 +3,7 @@
 Comprehensive Test Suite for tooluniverse-variant-analysis
 
 Tests VCF parsing, variant filtering, mutation classification, annotation,
-and BixBench-style question answering.
+and common variant-question helpers.
 """
 
 import os
@@ -432,13 +432,11 @@ def test_per_sample_vaf_stats():
 
 
 # ---------------------------------------------------------------------------
-# Phase 5: BixBench-style Question Tests
+# Phase 5: Question Tests
 # ---------------------------------------------------------------------------
 
-def test_bixbench_vaf_mutation_fraction():
-    """
-    BixBench Q: "What fraction of variants with VAF < 0.3 are annotated as missense mutations?"
-    """
+def test_vaf_mutation_fraction():
+    """Check the helper on bundled or synthetic sample data."""
     result = answer_vaf_mutation_fraction(
         TEST_VCF, max_vaf=0.3, mutation_type="missense", sample="SAMPLE1",
         use_cyvcf2=False,
@@ -452,10 +450,8 @@ def test_bixbench_vaf_mutation_fraction():
           f"({result['matching_mutation_type']}/{result['total_below_vaf']})")
 
 
-def test_bixbench_cohort_comparison():
-    """
-    BixBench Q: "What is the difference in missense variant frequency between cohorts?"
-    """
+def test_cohort_comparison():
+    """Check the helper on bundled or synthetic sample data."""
     result = answer_cohort_comparison(
         [TEST_VCF, TEST_VCF_COHORT2],
         mutation_type="missense",
@@ -473,10 +469,8 @@ def test_bixbench_cohort_comparison():
     print(f"    Difference: {result['frequency_difference']:.4f}")
 
 
-def test_bixbench_non_reference_after_filter():
-    """
-    BixBench Q: "After filtering intronic/intergenic variants, how many non-reference variants remain?"
-    """
+def test_non_reference_after_filter():
+    """Check the helper on bundled or synthetic sample data."""
     result = answer_non_reference_after_filter(
         TEST_VCF,
         exclude_intronic_intergenic=True,
@@ -491,10 +485,8 @@ def test_bixbench_non_reference_after_filter():
           f"Excluded: {result['excluded_intronic_intergenic']}, Remaining: {result['remaining']}")
 
 
-def test_bixbench_vaf_range_mutation():
-    """
-    BixBench Q variant: "What fraction of variants with VAF between 0.1 and 0.3 are synonymous?"
-    """
+def test_vaf_range_mutation():
+    """Check the helper on bundled or synthetic sample data."""
     vcf_data = parse_vcf(TEST_VCF)
     # Filter to VAF range
     criteria = FilterCriteria(min_vaf=0.1, max_vaf=0.3, sample="SAMPLE1")
@@ -507,10 +499,8 @@ def test_bixbench_vaf_range_mutation():
     print(f"    Fraction of VAF 0.1-0.3 that are synonymous: {frac:.4f} ({syn}/{total})")
 
 
-def test_bixbench_high_impact_count():
-    """
-    BixBench Q: "How many high-impact variants are there?"
-    """
+def test_high_impact_count():
+    """Check the helper on bundled or synthetic sample data."""
     vcf_data = parse_vcf(TEST_VCF)
     high_impact = [v for v in vcf_data.variants if v.impact == "HIGH"]
     assert len(high_impact) > 0, "Should have HIGH impact variants"
@@ -519,10 +509,8 @@ def test_bixbench_high_impact_count():
         print(f"      {v.key} - {v.gene} - {v.consequence}")
 
 
-def test_bixbench_missense_per_gene():
-    """
-    BixBench Q: "Which gene has the most missense variants?"
-    """
+def test_missense_per_gene():
+    """Check the helper on bundled or synthetic sample data."""
     vcf_data = parse_vcf(TEST_VCF)
     missense = [v for v in vcf_data.variants if v.mutation_type == "missense"]
     gene_counts = Counter(v.gene for v in missense if v.gene)
@@ -533,10 +521,8 @@ def test_bixbench_missense_per_gene():
         print(f"      {gene}: {count}")
 
 
-def test_bixbench_filter_then_count():
-    """
-    BixBench Q: "After removing variants with depth < 100 and VAF < 0.1, how many missense remain?"
-    """
+def test_filter_then_count():
+    """Check the helper on bundled or synthetic sample data."""
     vcf_data = parse_vcf(TEST_VCF)
     criteria = FilterCriteria(min_depth=100, min_vaf=0.1, sample="SAMPLE1")
     passing, _ = filter_variants(vcf_data.variants, criteria)
@@ -545,10 +531,8 @@ def test_bixbench_filter_then_count():
     assert len(passing) > 0
 
 
-def test_bixbench_clinical_variants():
-    """
-    BixBench Q: "How many variants have clinical significance annotations?"
-    """
+def test_clinical_variants():
+    """Check the helper on bundled or synthetic sample data."""
     vcf_data = parse_vcf(TEST_VCF)
     clinical = [v for v in vcf_data.variants if v.clinical_significance]
     assert len(clinical) > 0, "Should have clinically significant variants"
@@ -557,10 +541,8 @@ def test_bixbench_clinical_variants():
         print(f"      {v.key} - {v.gene} - {v.clinical_significance}")
 
 
-def test_bixbench_variant_type_distribution():
-    """
-    BixBench Q: "What is the distribution of variant types (SNV, indel)?"
-    """
+def test_variant_type_distribution():
+    """Check the helper on bundled or synthetic sample data."""
     vcf_data = parse_vcf(TEST_VCF)
     stats = compute_variant_statistics(vcf_data.variants)
     assert 'SNV' in stats['variant_types']
@@ -570,10 +552,8 @@ def test_bixbench_variant_type_distribution():
         print(f"      {vt}: {count} ({100*count/total:.1f}%)")
 
 
-def test_bixbench_sample_comparison():
-    """
-    BixBench Q: "Compare variant counts between samples."
-    """
+def test_sample_comparison():
+    """Check the helper on bundled or synthetic sample data."""
     vcf_data = parse_vcf(TEST_VCF)
     sample_variant_counts = {}
     for sample in vcf_data.samples:
@@ -852,17 +832,17 @@ def run_all_tests():
             ("Ti/Tv ratio", test_ti_tv_ratio),
             ("Per-sample VAF stats", test_per_sample_vaf_stats),
         ]),
-        ("Phase 5: BixBench Questions", [
-            ("VAF mutation fraction", test_bixbench_vaf_mutation_fraction),
-            ("Cohort comparison", test_bixbench_cohort_comparison),
-            ("Non-reference after filter", test_bixbench_non_reference_after_filter),
-            ("VAF range mutation", test_bixbench_vaf_range_mutation),
-            ("High impact count", test_bixbench_high_impact_count),
-            ("Missense per gene", test_bixbench_missense_per_gene),
-            ("Filter then count", test_bixbench_filter_then_count),
-            ("Clinical variants", test_bixbench_clinical_variants),
-            ("Variant type distribution", test_bixbench_variant_type_distribution),
-            ("Sample comparison", test_bixbench_sample_comparison),
+        ("Phase 5: Analysis questions", [
+            ("VAF mutation fraction", test_vaf_mutation_fraction),
+            ("Cohort comparison", test_cohort_comparison),
+            ("Non-reference after filter", test_non_reference_after_filter),
+            ("VAF range mutation", test_vaf_range_mutation),
+            ("High impact count", test_high_impact_count),
+            ("Missense per gene", test_missense_per_gene),
+            ("Filter then count", test_filter_then_count),
+            ("Clinical variants", test_clinical_variants),
+            ("Variant type distribution", test_variant_type_distribution),
+            ("Sample comparison", test_sample_comparison),
         ]),
         ("Phase 6: DataFrame", [
             ("DataFrame conversion", test_dataframe_conversion),

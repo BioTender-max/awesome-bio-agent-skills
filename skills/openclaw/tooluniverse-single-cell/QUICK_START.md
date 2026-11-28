@@ -10,7 +10,7 @@ pip install scanpy anndata leidenalg umap-learn harmonypy gseapy pandas numpy sc
 
 This Quick Start provides minimal examples to get started. For detailed workflows:
 
-- **SKILL.md** - High-level overview, decision trees, BixBench patterns
+- **SKILL.md** - High-level overview, decision trees, analysis patterns
 - **references/scanpy_workflow.md** - Complete pipeline (QC → clustering → DE)
 - **references/cell_communication.md** - L-R interactions, OmniPath integration
 - **references/clustering_guide.md** - Leiden, hierarchical, bootstrap consensus
@@ -56,58 +56,7 @@ Claude: [Uses sc.read_h5ad(), inspects adata.obs columns, reports cell types]
 
 ---
 
-## Example 2: Per-Cell-Type Differential Expression (bix-33 pattern)
-
-### Python SDK
-
-```python
-import scanpy as sc
-
-# Load data
-adata = sc.read_h5ad("pbmc_treatment.h5ad")
-
-# Normalize if raw counts
-sc.pp.normalize_total(adata, target_sum=1e4)
-sc.pp.log1p(adata)
-
-# DE per cell type between treatment and control
-cell_types = adata.obs['cell_type'].unique()
-de_results = {}
-
-for ct in cell_types:
-    adata_ct = adata[adata.obs['cell_type'] == ct].copy()
-    n_treat = (adata_ct.obs['condition'] == 'treatment').sum()
-    n_ctrl = (adata_ct.obs['condition'] == 'control').sum()
-    if n_treat < 3 or n_ctrl < 3:
-        continue
-
-    sc.tl.rank_genes_groups(adata_ct, groupby='condition',
-                             groups=['treatment'], reference='control',
-                             method='wilcoxon')
-    df = sc.get.rank_genes_groups_df(adata_ct, group='treatment')
-    n_sig = (df['pvals_adj'] < 0.05).sum()
-    de_results[ct] = {'n_sig': n_sig, 'results': df}
-    print(f"{ct}: {n_sig} significant DEGs")
-
-# Which cell type has most DEGs?
-top_ct = max(de_results, key=lambda x: de_results[x]['n_sig'])
-print(f"Most DEGs: {top_ct} ({de_results[top_ct]['n_sig']})")
-```
-
-### MCP (Conversational)
-
-```
-User: Which immune cell type has the highest number of significantly
-differentially expressed genes after AAV9 mini-dystrophin treatment?
-
-Claude: [Loads h5ad, runs per-cell-type DE, identifies CD14 Monocytes]
-```
-
-**See also**: SKILL.md "Pattern 1: Per-Cell-Type Differential Expression"
-
----
-
-## Example 3: Gene Length vs Expression Correlation (bix-22 pattern)
+## Example 3: Gene Length vs Expression Correlation
 
 ### Python SDK
 
@@ -149,7 +98,7 @@ for ct in cell_types:
 
 ---
 
-## Example 4: PCA on Expression Matrix (bix-27 pattern)
+## Example 4: PCA on Expression Matrix
 
 ### Python SDK
 
@@ -182,7 +131,7 @@ print(f"Cumulative (10 PCs): {sum(pca.explained_variance_ratio_[:10])*100:.2f}%"
 
 ---
 
-## Example 5: Statistical Comparison of Cell Types (bix-31 pattern)
+## Example 5: Statistical Comparison of Cell Types
 
 ### Python SDK
 
@@ -206,7 +155,7 @@ print(f"p-value: {p_val:.4e}")
 
 ---
 
-## Example 6: ANOVA of miRNA Expression Across Cell Types (bix-36 pattern)
+## Example 6: ANOVA of miRNA Expression Across Cell Types
 
 ### Python SDK
 

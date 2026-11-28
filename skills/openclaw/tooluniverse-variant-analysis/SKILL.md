@@ -255,7 +255,7 @@ criteria = FilterCriteria(
 
 ---
 
-## Answering BixBench Questions
+## Answering Analysis questions
 
 ### Pattern 1: VAF + Mutation Type Fraction
 
@@ -355,7 +355,7 @@ report = variant_analysis_pipeline(
 )
 ```
 
-### Pattern 4: BixBench Question Answering
+### Pattern 4: Question Answering
 Parse VCF, apply specific filters, compute targeted statistics to answer precise questions.
 
 ```python

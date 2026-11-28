@@ -14,7 +14,6 @@ __author__ = "qiao"
 Conduct the first stage retrieval by the hybrid retriever 
 """
 
-from beir.datasets.data_loader import GenericDataLoader
 import faiss
 import json
 from nltk import word_tokenize
@@ -133,10 +132,10 @@ if __name__ == "__main__":
 	medcpt_wt = int(sys.argv[5])
 
 	# how many to rank
-	N = 2000 
+	N = 2000
 
-	# loading the qrels
-	_, _, qrels = GenericDataLoader(data_folder=f"dataset/{corpus}/").load(split="test")
+	# Relevance labels (qrels) are not shipped with this skill. Retrieval
+	# ranks trials for each query and does not score them against a test set.
 
 	# loading all types of queries
 	id2queries = json.load(open(f"dataset/{corpus}/id2queries.json"))
@@ -153,7 +152,6 @@ if __name__ == "__main__":
 	output_path = f"results/qid2nctids_results_{q_type}_{corpus}_k{k}_bm25wt{bm25_wt}_medcptwt{medcpt_wt}_N{N}.json"
 	
 	qid2nctids = {}
-	recalls = []
 
 	with open(f"dataset/{corpus}/queries.jsonl", "r") as f:
 		for line in tqdm.tqdm(f.readlines()):
@@ -161,11 +159,6 @@ if __name__ == "__main__":
 			query = entry["text"]
 			qid = entry["_id"]
 
-			if qid not in qrels:
-				continue
-
-			truth_sum = sum(qrels[qid].values())
-			
 			# get the keyword list
 			if q_type in ["raw", "human_summary"]:
 				conditions = [id2queries[qid][q_type]]
@@ -228,9 +221,6 @@ if __name__ == "__main__":
 			top_nctids = [nctid for nctid, _ in nctid2score[:N]]
 			qid2nctids[qid] = top_nctids
 
-			actual_sum = sum([qrels[qid].get(nctid, 0) for nctid in top_nctids])
-			recalls.append(actual_sum / truth_sum)
-	
 	with open(output_path, "w") as f:
 		json.dump(qid2nctids, f, indent=4)
 

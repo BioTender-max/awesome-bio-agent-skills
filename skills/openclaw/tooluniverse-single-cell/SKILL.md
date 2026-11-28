@@ -28,7 +28,6 @@ Apply when users:
 - Questions mention "single-cell", "scRNA-seq", "cell type", "h5ad"
 - Questions involve immune cell types (CD4, CD8, CD14, CD19, monocytes, etc.)
 
-**BixBench Coverage**: 18+ questions across 5 projects (bix-22, bix-27, bix-31, bix-33, bix-36)
 
 **NOT for** (use other skills instead):
 - Bulk RNA-seq DESeq2 analysis only → Use `tooluniverse-rnaseq-deseq2`
@@ -94,12 +93,12 @@ START: User question about scRNA-seq data
 │  │
 │  ├─ DIFFERENTIAL EXPRESSION (per-cell-type comparison)
 │  │  └─ Workflow: Load → Normalize → Per-CT DE → Report
-│  │     Pattern: Most common BixBench pattern (bix-33)
+│  │     Pattern: Most common analysis pattern
 │  │     See: Section "Per-Cell-Type Differential Expression" below
 │  │
 │  ├─ CORRELATION ANALYSIS (gene property vs expression)
 │  │  └─ Workflow: Load → Filter genes → Compute correlation
-│  │     Pattern: Gene length vs expression (bix-22)
+│  │     Pattern: Gene length vs expression
 │  │     See: Section "Statistical Analysis on Expression Data" below
 │  │
 │  ├─ CLUSTERING & PCA (expression matrix analysis)
@@ -129,7 +128,7 @@ START: User question about scRNA-seq data
 
 ---
 
-## Common Analysis Patterns (BixBench)
+## Common Analysis Patterns ()
 
 ### Pattern 1: Per-Cell-Type Differential Expression
 
@@ -173,7 +172,7 @@ top_ct = max(de_results, key=lambda x: de_results[x]['n_sig'])
 print(f"Answer: {top_ct} ({de_results[top_ct]['n_sig']} DEGs)")
 ```
 
-**BixBench**: bix-33
+
 
 **See**: references/scanpy_workflow.md "Differential Expression"
 
@@ -221,7 +220,7 @@ for ct in cell_types:
     print(f"{ct}: r = {r:.6f}, p = {p:.2e}, n = {valid.sum()} genes")
 ```
 
-**BixBench**: bix-22
+
 
 **See**: SKILL_OLD.md "Phase 6: Statistical Analysis on Expression Data"
 
@@ -256,7 +255,7 @@ print(f"PC1+PC2: {sum(pca.explained_variance_ratio_[:2])*100:.2f}%")
 print(f"Top 10 PCs: {sum(pca.explained_variance_ratio_[:10])*100:.2f}%")
 ```
 
-**BixBench**: bix-27
+
 
 **See**: references/clustering_guide.md "PCA Analysis"
 
@@ -288,7 +287,7 @@ print(f"t-statistic: {t_stat:.4f}")
 print(f"p-value: {p_val:.4e}")
 ```
 
-**BixBench**: bix-31
+
 
 **See**: SKILL_OLD.md "Phase 6.3: T-Tests Between Groups"
 
@@ -322,7 +321,7 @@ print(f"F-statistic: {f_stat:.4f}")
 print(f"p-value: {p_val:.4e}")
 ```
 
-**BixBench**: bix-36
+
 
 **See**: SKILL_OLD.md "Phase 6.4: ANOVA Across Groups"
 
@@ -505,7 +504,7 @@ Statistical Tests Only:
 
 ## Statistical Analysis on Expression Data
 
-For BixBench questions requiring specific statistical tests:
+For questions that name a statistical test:
 
 ### Pearson/Spearman Correlation
 ```python
@@ -714,6 +713,5 @@ This skill provides:
 8. Trajectory inference and pseudotime
 9. Integration with ToolUniverse for annotation and enrichment
 
-**BixBench Coverage**: 18+ questions across 5 projects (bix-22, bix-27, bix-31, bix-33, bix-36)
 
 **For detailed workflows, see references/ directory.**
