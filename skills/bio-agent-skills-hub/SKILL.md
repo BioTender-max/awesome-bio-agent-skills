@@ -1,7 +1,7 @@
 ---
 name: bio-agent-skills-hub
 description: >-
-  Discover and invoke 1,676 deduplicated biomedical AI agent skills from the
+  Discover and invoke 1,677 deduplicated biomedical AI agent skills from the
   Awesome Bio Agent Skills repository (20 source repos, 15 categories). Use this
   skill as a router whenever a user needs a bioinformatics/biomedical task
   (genomics, transcriptomics, single-cell, proteomics, protein design, clinical,
@@ -13,14 +13,14 @@ tags: [genomics, transcriptomics, single-cell, proteomics, protein-design, clini
 
 # Bio Agent Skills Hub
 
-A **router/index skill** over **1,676 deduplicated biomedical AI agent skills**, aggregated and
+A **router/index skill** over **1,677 deduplicated biomedical AI agent skills**, aggregated and
 deduplicated from **20 open-source repositories** into **15 categories**. Each skill is a
 self-contained `SKILL.md` folder compatible with Claude-based agent frameworks.
 
 - Repository: **https://github.com/BioTender-max/awesome-bio-agent-skills**
-- Machine-readable index (authoritative): **`https://raw.githubusercontent.com/BioTender-max/awesome-bio-agent-skills/main/bioskill_index_v3.csv`** (1,676 rows)
+- Machine-readable index (authoritative): **`https://raw.githubusercontent.com/BioTender-max/awesome-bio-agent-skills/main/bioskill_index_v3.csv`** (1,677 rows)
 
-> This skill does **not** duplicate the 1,676 skills. It tells the agent how to (1) **search** the
+> This skill does **not** duplicate the 1,677 skills. It tells the agent how to (1) **search** the
 > index, (2) **locate** the single best-matching skill, (3) **fetch** that skill's `SKILL.md` on
 > demand, and (4) **follow** it. Skill bodies are fetched from GitHub on demand; a `git clone`
 > fallback (incl. a China mirror) is provided for offline / bulk / private use.
@@ -45,7 +45,7 @@ import pandas as pd
 
 # Authoritative v3 index. Prefer a local copy if this skill bundles one; else read from GitHub raw.
 INDEX_URL = "https://raw.githubusercontent.com/BioTender-max/awesome-bio-agent-skills/main/bioskill_index_v3.csv"
-df = pd.read_csv(INDEX_URL)   # 1,676 rows
+df = pd.read_csv(INDEX_URL)   # 1,677 rows
 
 def search_skills(query, category=None, source=None, top=15):
     """Keyword search over name+description+category+source. Returns candidate skills."""
@@ -113,7 +113,7 @@ browsable table for that category.
 | Category (`key`) | Skills | README section | Topics |
 |------------------|-------:|----------------|--------|
 | `genomics` | 526 | [Genomics](https://github.com/BioTender-max/awesome-bio-agent-skills#genomics) | WGS/WES, variant calling, GWAS, CNV, structural variants, alignment, assembly |
-| `biology-other` | 236 | [Biology and AI](https://github.com/BioTender-max/awesome-bio-agent-skills#biology-and-ai) | Drug discovery, molecular docking, protein binder design, cheminformatics |
+| `biology-other` | 237 | [Biology and AI](https://github.com/BioTender-max/awesome-bio-agent-skills#biology-and-ai) | Drug discovery, molecular docking, protein binder design, cheminformatics |
 | `proteomics` | 167 | [Proteomics](https://github.com/BioTender-max/awesome-bio-agent-skills#proteomics) | Mass spectrometry, structure prediction (AlphaFold/ESM), binding affinity |
 | `clinical` | 152 | [Clinical and Medical](https://github.com/BioTender-max/awesome-bio-agent-skills#clinical-and-medical) | EHR, clinical trials, survival analysis, ACMG, precision medicine |
 | `single-cell` | 144 | [Single-Cell Analysis](https://github.com/BioTender-max/awesome-bio-agent-skills#single-cell-analysis) | scRNA-seq QC, clustering, trajectory, cell communication, spatial, multimodal |
@@ -155,7 +155,7 @@ filter the index. (`bio-agent-skills-hub` is this self-referential hub entry.)
 | `evoskills` — [EvoScientist/EvoSkills](https://github.com/EvoScientist/EvoSkills) | 13 | Research-lifecycle skills: ideation, planning, execution, writing, review. |
 | `medgeclaw` — [xjtulyc/MedgeClaw](https://github.com/xjtulyc/MedgeClaw) | 7 | Biomedical research skills with dashboard, RStudio, JupyterLab integration. |
 | `zamushwani` — [zamushwani2/biomedical-ai-skills](https://github.com/zamushwani2/biomedical-ai-skills) | 4 | Cancer multi-omics analysis skills in R. |
-| `bio-agent-skills-hub` — [BioTender-max/awesome-bio-agent-skills](https://github.com/BioTender-max/awesome-bio-agent-skills) | 1 | Self-referential hub skill that indexes this collection. |
+| `bio-agent-skills-hub` — [BioTender-max/awesome-bio-agent-skills](https://github.com/BioTender-max/awesome-bio-agent-skills) | 2 | First-party skills: this hub, and deep-research-adapted (Apache-2.0 derivative; not CC0). |
 | `sragent` — [ArcInstitute/SRAgent](https://github.com/ArcInstitute/SRAgent) | 1 | Intelligent SRA and GEO dataset retrieval. |
 
 ---
@@ -189,5 +189,5 @@ for the chosen tool. Browse: https://github.com/BioTender-max/awesome-bio-agent-
 
 - The index (`bioskill_index_v3.csv`) is the single source of truth for what exists and where; always
   resolve `archive_path` from it rather than guessing folder names.
-- Counts above (1,676 skills / 20 sources / 15 categories) match the repository README and index.
+- Counts above (1,677 skills / 20 sources / 15 categories) match `bioskill_index_v3.csv`. The README headline also counts externally linked NVIDIA BioNeMo and Claude Science skills.
 - Content fetch requires network access and a public repository; use the clone fallback otherwise.
