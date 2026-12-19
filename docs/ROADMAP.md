@@ -156,7 +156,7 @@
 
 <div align="center">
 
-*7 scenarios · 50+ skill recommendations · Start from any step*
+*7 scenarios · Start from any step*
 
 [← Back to main README](../README.md)
 

@@ -340,7 +340,7 @@ See `references/parsimony_analysis.md` for full workflow.
 
 ---
 
-## Answer Extraction for 
+## Answer Extraction
 
 | Question Pattern | Extraction Method |
 |-----------------|-------------------|
