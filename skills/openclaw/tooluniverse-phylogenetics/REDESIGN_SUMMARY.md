@@ -60,10 +60,10 @@ tooluniverse-phylogenetics/
 1. **When to Use** - Clear use cases
 2. **High-Level Decision Tree** - Visual workflow
 3. **Quick Reference** - Common metrics table
-4. **Common Analysis Patterns** - BixBench workflows
+4. **Common Analysis Patterns** - workflows
 5. **Choosing Methods** - When to use NJ/UPGMA/Parsimony
 6. **Batch Processing** - Group analysis
-7. **Answer Extraction** - BixBench patterns
+7. **Answer Extraction** - analysis patterns
 8. **ToolUniverse Integration** - Sequence retrieval
 
 ## References Directory
@@ -76,7 +76,7 @@ tooluniverse-phylogenetics/
 - Comprehensive statistics
 - Format conversion
 - Filtering alignments
-- BixBench patterns
+- analysis patterns
 
 ### tree_building.md (591 lines)
 - Tree file loading
@@ -88,7 +88,7 @@ tooluniverse-phylogenetics/
 - Tree comparison (Robinson-Foulds)
 - Batch processing
 - Decision guide for methods
-- BixBench patterns
+- analysis patterns
 
 ### parsimony_analysis.md (591 lines)
 - File discovery (discover_gene_files)
@@ -96,7 +96,7 @@ tooluniverse-phylogenetics/
 - Summary statistics
 - Group comparisons (Mann-Whitney U)
 - Paired comparisons
-- Complete workflow examples (5 BixBench patterns)
+- Complete workflow examples (5 analysis patterns)
 - Answer extraction patterns
 - Rounding guide
 
@@ -109,7 +109,7 @@ tooluniverse-phylogenetics/
 - Rounding and precision issues
 - Tree construction issues
 - Performance issues
-- BixBench-specific issues
+- issues
 
 ## Scripts Directory
 
@@ -168,7 +168,7 @@ vs. Original 836 lines (monolithic)
 ## Next Steps
 
 1. Test scripts work correctly
-2. Verify all BixBench patterns covered
+2. Verify all analysis patterns covered
 3. Update README.md with navigation
 4. Consider adding example data
 
@@ -180,7 +180,7 @@ vs. Original 836 lines (monolithic)
 - ✅ Scripts directory created (2 utilities)
 - ✅ Follows skill-creator pattern
 - ✅ Clear workflow decision trees
-- ✅ BixBench coverage maintained (33 questions, 8 projects)
+- ✅ coverage maintained (33 questions, 8 projects)
 - ✅ All metrics documented
 - ✅ Troubleshooting guide included
 

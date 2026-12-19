@@ -7,6 +7,8 @@ detailed-description: "Analyze enrichment of ChIP-seq peaks from 433,000+ experi
 starting-prompt: Find ChIP-seq peak enrichment near my genes using ChIP-Atlas database . .
 ---
 
+> **Requires the full OmicsClaw repository.** This folder is the skill text only. `scripts/`, `knowledge_base/`, and `references/` named below are not in this collection. Clone https://github.com/TianGzlab/OmicsClaw at `90a3bec3e6549bc33dddbf67e4b23869736c49d1` and run from that checkout. Details: `../README.md`.
+
 # ChIP-Atlas Peak Enrichment
 
 Find ChIP-seq peak enrichment near your genes using the official ChIP-Atlas Enrichment Analysis API.

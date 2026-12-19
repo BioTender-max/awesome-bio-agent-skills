@@ -7,6 +7,8 @@ detailed-description: "Performs multi-omics factor analysis using MOFA2 to decom
 starting-prompt: Integrate my multi-omics data using MOFA+ to identify latent factors driving cross-omics variation . .
 ---
 
+> **Requires the full OmicsClaw repository.** This folder is the skill text only. `scripts/`, `knowledge_base/`, and `references/` named below are not in this collection. Clone https://github.com/TianGzlab/OmicsClaw at `90a3bec3e6549bc33dddbf67e4b23869736c49d1` and run from that checkout. Details: `../README.md`.
+
 # Multi-Omics Integration (MOFA+)
 
 Identify **latent factors** driving variation across 2+ omics layers using **MOFA+** (Multi-Omics Factor Analysis). Decomposes multi-omics data into interpretable factors, each capturing shared or view-specific biological signal. Handles **missing data** across views natively.

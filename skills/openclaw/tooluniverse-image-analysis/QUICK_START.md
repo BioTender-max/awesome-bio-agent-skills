@@ -24,9 +24,9 @@ pip install pandas numpy scipy statsmodels patsy scikit-image tifffile
 
 ## Use Case 1: Analyzing Pre-Quantified Data (CSV)
 
-Most BixBench imaging questions provide CSV files with measurements already done by ImageJ or CellProfiler.
+Measurement tables are often provided as CSV files with measurements already done by ImageJ or CellProfiler.
 
-### Colony Morphometry (bix-18 pattern)
+### Colony Morphometry
 
 ```python
 import pandas as pd

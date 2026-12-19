@@ -1218,14 +1218,14 @@ def test_49_ensembl_regulatory_features():
 
 
 # ============================================================
-# Phase 16: BixBench-Style Question Tests
+# Phase 16: Question-pattern tests
 # ============================================================
 
-def test_50_bixbench_complete_cases():
-    """BixBench: How many patients have no missing data for all modalities?"""
+def test_50_complete_cases():
+    """Synthetic check for this analysis helper."""
     np.random.seed(42)
 
-    # Setup data similar to BixBench scenario
+    # Setup data similar to scenario
     patients = [f'P{i:03d}' for i in range(100)]
     clinical = pd.DataFrame({
         'vital_status': np.random.choice(['Alive', 'Dead', None], 100, p=[0.45, 0.45, 0.1]),
@@ -1244,8 +1244,8 @@ def test_50_bixbench_complete_cases():
     assert len(complete) > 0
 
 
-def test_51_bixbench_cpg_density_ratio():
-    """BixBench: Chromosome density ratio of age-related CpGs"""
+def test_51_cpg_density_ratio():
+    """Synthetic check for this analysis helper."""
     # Simulated age-related CpGs mapped to chromosomes
     np.random.seed(42)
     n_cpgs = 1000
@@ -1287,8 +1287,8 @@ def test_51_bixbench_cpg_density_ratio():
         print(f"    Densities: {densities}")
 
 
-def test_52_bixbench_genome_wide_density():
-    """BixBench: Genome-wide average CpG density"""
+def test_52_genome_wide_density():
+    """Synthetic check for this analysis helper."""
     np.random.seed(42)
 
     chr_lengths = {
@@ -1308,8 +1308,8 @@ def test_52_bixbench_genome_wide_density():
     assert density > 0
 
 
-def test_53_bixbench_sig_dmp_count():
-    """BixBench: How many CpG sites show significant differential methylation?"""
+def test_53_sig_dmp_count():
+    """Synthetic check for this analysis helper."""
     np.random.seed(42)
     n_probes = 500
     n_per_group = 10
@@ -1332,8 +1332,8 @@ def test_53_bixbench_sig_dmp_count():
     assert n_sig > 10, "Should detect significant DMPs"
 
 
-def test_54_bixbench_chr_specific_delta():
-    """BixBench: Average beta difference on chromosome 17"""
+def test_54_chr_specific_delta():
+    """Synthetic check for this analysis helper."""
     np.random.seed(42)
 
     # Simulated data: 100 probes on chr17
@@ -1506,12 +1506,12 @@ def main():
         test_48_chipatlas_experiments,
         test_49_ensembl_regulatory_features,
 
-        # Phase 16: BixBench-Style Questions
-        test_50_bixbench_complete_cases,
-        test_51_bixbench_cpg_density_ratio,
-        test_52_bixbench_genome_wide_density,
-        test_53_bixbench_sig_dmp_count,
-        test_54_bixbench_chr_specific_delta,
+        # Phase 16: Question-pattern checks
+        test_50_complete_cases,
+        test_51_cpg_density_ratio,
+        test_52_genome_wide_density,
+        test_53_sig_dmp_count,
+        test_54_chr_specific_delta,
 
         # Phase 17: Edge Cases
         test_55_empty_dataframe,

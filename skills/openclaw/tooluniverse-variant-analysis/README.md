@@ -10,7 +10,7 @@ This skill provides comprehensive variant analysis capabilities:
 - **Mutation Classification**: Automatic mapping of SnpEff, VEP, and GATK annotations to standardized mutation types
 - **Flexible Filtering**: VAF, depth, quality, consequence, population frequency, chromosome
 - **ToolUniverse Integration**: Annotation via MyVariant.info (ClinVar, dbSNP, gnomAD, CADD, SIFT, PolyPhen)
-- **BixBench Support**: Designed to answer bioinformatics analysis questions about VCF data
+- **Support**: Designed to answer bioinformatics analysis questions about VCF data
 
 ## Installation
 
@@ -49,7 +49,7 @@ stats = compute_variant_statistics(passing)
 print(f"Ti/Tv: {stats['ti_tv_ratio']}")
 print(f"Missense: {stats['mutation_types'].get('missense', 0)}")
 
-# Answer BixBench question
+# Fraction of variants under a VAF cutoff with a given consequence
 result = answer_vaf_mutation_fraction("variants.vcf", max_vaf=0.3, mutation_type="missense")
 print(f"Fraction of VAF<0.3 that are missense: {result['fraction']:.4f}")
 ```
@@ -75,7 +75,7 @@ Phase 1: VCF Parsing         - 10/10 PASS
 Phase 2: Classification       - 10/10 PASS
 Phase 3: Filtering            - 12/12 PASS
 Phase 4: Statistics           -  4/4  PASS
-Phase 5: BixBench Questions   - 10/10 PASS
+Phase 5: Analysis questions   - 10/10 PASS
 Phase 6: DataFrame            -  3/3  PASS
 Phase 7: Report Generation    -  2/2  PASS
 Phase 8: ToolUniverse Annot.  -  3/3  PASS

@@ -5,7 +5,7 @@ description: Production-ready microscopy image analysis and quantitative imaging
 
 # Microscopy Image Analysis and Quantitative Imaging Data
 
-Production-ready skill for analyzing microscopy-derived measurement data using pandas, numpy, scipy, statsmodels, and scikit-image. Designed for BixBench imaging questions covering colony morphometry, cell counting, fluorescence quantification, regression modeling, and statistical comparisons.
+Production-ready skill for analyzing microscopy-derived measurement data using pandas, numpy, scipy, statsmodels, and scikit-image. Covers colony morphometry, cell counting, fluorescence quantification, regression modeling, and statistical comparisons.
 
 **IMPORTANT**: This skill handles complex multi-workflow analysis. Most implementation details have been moved to `references/` for progressive disclosure. This document focuses on high-level decision-making and workflow orchestration.
 
@@ -27,7 +27,6 @@ Apply when users:
 - Need fluorescence intensity quantification or colocalization analysis
 - Ask about image segmentation results (counts, areas, shapes)
 
-**BixBench Coverage**: 21 questions across 4 projects (bix-18, bix-19, bix-41, bix-54)
 
 **NOT for** (use other skills instead):
 - Phylogenetic analysis → Use `tooluniverse-phylogenetics`
@@ -84,7 +83,7 @@ START: User question about microscopy data
 │  │
 │  ├─ PRE-QUANTIFIED DATA (CSV/TSV with measurements)
 │  │  └─ Workflow: Load → Parse question → Statistical analysis
-│  │     Pattern: Most common BixBench pattern (bix-18, bix-19, bix-41, bix-54)
+│  │     Pattern: group summaries, effect sizes, multiple comparisons, regression
 │  │     See: Section "Quantitative Data Analysis" below
 │  │
 │  └─ RAW IMAGES (TIFF, PNG, multi-channel)
@@ -274,11 +273,9 @@ See: **references/image_processing.md** "Library Selection Guide"
 
 ---
 
-## Common BixBench Patterns
+## Common analysis patterns
 
-### Pattern 1: Colony Morphometry (bix-18)
-
-**Question type**: "Mean circularity of genotype with largest area?"
+### Pattern 1: Colony Morphometry
 
 **Data**: CSV with Genotype, Area, Circularity columns
 
@@ -290,9 +287,7 @@ See: **references/image_processing.md** "Library Selection Guide"
 
 See: **references/segmentation.md** "Colony Morphometry Analysis"
 
-### Pattern 2: Cell Counting Statistics (bix-19)
-
-**Question type**: "Cohen's d for NeuN counts between conditions?"
+### Pattern 2: Cell Counting Statistics
 
 **Data**: CSV with Condition, NeuN_count, Sex, Hemisphere columns
 
@@ -304,9 +299,7 @@ See: **references/segmentation.md** "Colony Morphometry Analysis"
 
 See: **references/statistical_analysis.md** "Effect Size Calculations"
 
-### Pattern 3: Multi-Group Comparison (bix-41)
-
-**Question type**: "Dunnett's test: How many ratios equivalent to control?"
+### Pattern 3: Multi-Group Comparison
 
 **Data**: CSV with multiple co-culture ratios, Area, Circularity
 
@@ -318,9 +311,7 @@ See: **references/statistical_analysis.md** "Effect Size Calculations"
 
 See: **references/statistical_analysis.md** "Dunnett's Test"
 
-### Pattern 4: Regression Optimization (bix-54)
-
-**Question type**: "Peak frequency from natural spline model?"
+### Pattern 4: Regression Optimization
 
 **Data**: CSV with co-culture frequencies and Area measurements
 
@@ -394,7 +385,7 @@ For complete implementations and protocols:
 
 ### Matching R Statistical Functions
 
-Some BixBench questions use R for analysis. Python equivalents:
+When a published analysis used R, these Python equivalents apply:
 
 - **R's Dunnett test** (`multcomp::glht`) → `scipy.stats.dunnett()` (scipy ≥ 1.10)
 - **R's natural spline** (`ns(x, df=4)`) → `patsy.cr(x, knots=...)` with explicit quantile knots
@@ -405,7 +396,7 @@ See: **references/statistical_analysis.md** for exact parameter matching
 
 ### Answer Formatting
 
-BixBench expects specific formats:
+Match the numeric format the question requests:
 - "to the nearest thousand": `int(round(val, -3))`
 - Percentages: Usually integer or 1-2 decimal places
 - Cohen's d: 3 decimal places

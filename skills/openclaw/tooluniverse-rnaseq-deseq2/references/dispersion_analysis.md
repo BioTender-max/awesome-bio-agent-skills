@@ -57,7 +57,7 @@ def get_dispersion_data(dds):
 def dispersion_diagnostics(dds, threshold=1e-5):
     """Analyze dispersion estimates for diagnostics.
 
-    Common BixBench question: "How many genes have a dispersion estimate
+    Common analysis question: "How many genes have a dispersion estimate
     below 1e-05 prior to dispersion fitting?"
 
     Answer: Count genewise_dispersions < threshold
@@ -287,7 +287,6 @@ from pydeseq2.dds import DeseqDataSet
 dds = DeseqDataSet(counts=counts, metadata=metadata, design="~condition", quiet=True)
 dds.deseq2()
 
-# Question: "How many genes have dispersion below 1e-5 prior to fitting?"
 genewise = dds.var['genewise_dispersions']
 answer = (genewise < 1e-5).sum()
 print(f"Genes with dispersion < 1e-5 (prior to fitting): {answer}")
@@ -311,12 +310,11 @@ conv = check_dispersion_convergence(dds)
 print(f"\nDispersion fitting convergence: {'OK' if conv['converged'] else 'FAILED'}")
 ```
 
-## BixBench Pattern Examples
+## Analysis pattern Examples
 
 ### Pattern: Count below threshold prior to fitting
 
 ```python
-# Question: "How many genes have a dispersion estimate below 1e-05 prior to dispersion fitting?"
 genewise = dds.var['genewise_dispersions']
 answer = (genewise < 1e-5).sum()
 ```
@@ -324,7 +322,6 @@ answer = (genewise < 1e-5).sum()
 ### Pattern: Median dispersion
 
 ```python
-# Question: "What is the median dispersion after shrinkage?"
 map_disp = dds.var['MAP_dispersions']
 answer = round(map_disp.median(), 6)
 ```
@@ -332,7 +329,6 @@ answer = round(map_disp.median(), 6)
 ### Pattern: Range of dispersions
 
 ```python
-# Question: "What is the minimum gene-wise dispersion?"
 genewise = dds.var['genewise_dispersions']
 answer = f"{genewise.min():.2E}"
 ```

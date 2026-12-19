@@ -1,22 +1,10 @@
 # tooluniverse-single-cell
 
-Production-ready single-cell genomics and expression matrix analysis skill for BixBench.
+Production-ready single-cell genomics and expression matrix analysis skill.
 
 ## Overview
 
 This skill provides comprehensive single-cell RNA-seq analysis using scanpy, anndata, scipy, and ToolUniverse. It handles both full scRNA-seq workflows (raw counts to annotated cell types) and targeted expression-level analyses (per-cell-type differential expression, gene correlation, clustering, ANOVA).
-
-## BixBench Coverage
-
-**18+ questions across 5 projects:**
-
-| Project | Questions | Analysis Type |
-|---------|-----------|---------------|
-| bix-22 | 5 | Gene length vs expression correlation by immune cell type |
-| bix-27 | 3 | PCA on expression matrix, hierarchical/bootstrap clustering |
-| bix-31 | 4 | Cell-type-specific DE, t-tests comparing cell types |
-| bix-33 | 2 | Single-cell DE by cell type after treatment |
-| bix-36 | 4 | miRNA expression ANOVA across cell types, fold changes |
 
 ## Capabilities
 
@@ -107,7 +95,7 @@ tooluniverse-single-cell/
 
 ### Documentation Organization
 
-- **SKILL.md**: High-level workflows, decision trees, BixBench patterns (start here)
+- **SKILL.md**: High-level workflows, decision trees, analysis patterns (start here)
 - **references/**: Detailed implementation guides (dive deep when needed)
 - **scripts/**: Ready-to-use utilities (for common operations)
 

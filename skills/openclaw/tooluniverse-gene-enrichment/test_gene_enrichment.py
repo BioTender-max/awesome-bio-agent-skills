@@ -1148,11 +1148,11 @@ def test_44_go_library_versions():
 
 
 # ============================================================
-# Phase 15: BixBench-Style Question Tests
+# Phase 15: Question-pattern tests
 # ============================================================
 
-def test_45_bixbench_adjusted_pval_question():
-    """BixBench: Find adjusted p-value for a specific GO term"""
+def test_45_adjusted_pval_question():
+    """Synthetic check for this analysis helper."""
     import gseapy
 
     gene_list = CANCER_GENES
@@ -1176,8 +1176,8 @@ def test_45_bixbench_adjusted_pval_question():
     assert adj_pval < 0.05, "Expected significant result for cancer genes"
 
 
-def test_46_bixbench_most_enriched_pathway():
-    """BixBench: Find most significantly enriched KEGG pathway"""
+def test_46_most_enriched_pathway():
+    """Synthetic check for this analysis helper."""
     import gseapy
 
     result = gseapy.enrichr(
@@ -1197,8 +1197,8 @@ def test_46_bixbench_most_enriched_pathway():
     print(f"    Adjusted P-value: {most_enriched['Adjusted P-value']:.6e}")
 
 
-def test_47_bixbench_metabolic_pathway_gsea():
-    """BixBench: Find most enriched metabolic pathway using GSEA"""
+def test_47_metabolic_pathway_gsea():
+    """Synthetic check for this analysis helper."""
     import gseapy
     import pandas as pd
     import numpy as np
@@ -1236,8 +1236,8 @@ def test_47_bixbench_metabolic_pathway_gsea():
         print(f"    NES: {top['NES']}, FDR: {top['FDR q-val']}")
 
 
-def test_48_bixbench_enrichgo_equivalent():
-    """BixBench: enrichGO equivalent using gseapy (enrichGO is R/clusterProfiler)"""
+def test_48_enrichgo_equivalent():
+    """Synthetic check for this analysis helper."""
     import gseapy
 
     # enrichGO equivalent in Python = gseapy.enrichr with GO libraries
@@ -1435,11 +1435,11 @@ def main():
         test_43_list_available_libraries,
         test_44_go_library_versions,
 
-        # Phase 15: BixBench-Style Questions
-        test_45_bixbench_adjusted_pval_question,
-        test_46_bixbench_most_enriched_pathway,
-        test_47_bixbench_metabolic_pathway_gsea,
-        test_48_bixbench_enrichgo_equivalent,
+        # Phase 15: Question-pattern checks
+        test_45_adjusted_pval_question,
+        test_46_most_enriched_pathway,
+        test_47_metabolic_pathway_gsea,
+        test_48_enrichgo_equivalent,
 
         # Phase 16: Integration
         test_49_full_enrichment_pipeline,

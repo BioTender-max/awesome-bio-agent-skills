@@ -1,6 +1,6 @@
 # tooluniverse-statistical-modeling
 
-Statistical modeling skill for biomedical data analysis, designed to solve BixBench regression, survival, and statistical testing questions.
+Statistical modeling skill for biomedical regression, survival, and statistical testing.
 
 ## Capabilities
 
@@ -15,9 +15,9 @@ Statistical modeling skill for biomedical data analysis, designed to solve BixBe
 | Kaplan-Meier Estimation | `lifelines.KaplanMeierFitter` | Median survival, survival curves, log-rank test |
 | Statistical Tests | `scipy.stats` | t-test, chi-square, Fisher, ANOVA, Mann-Whitney, etc. |
 
-## BixBench Question Coverage
+## Question coverage
 
-The skill handles these BixBench question patterns:
+The skill handles these question patterns:
 
 1. **Odds ratio extraction**: "What is the odds ratio of X associated with Y?"
 2. **Ordinal logistic regression**: "What is the OR using ordered logit model?"
@@ -47,7 +47,7 @@ scipy>=1.10.0
 |------|-------------|
 | `SKILL.md` | Full skill specification with all phases and code patterns |
 | `QUICK_START.md` | 8 worked examples covering all model types |
-| `EXAMPLES.md` | Detailed BixBench-style worked examples |
+| `EXAMPLES.md` | Detailed worked examples |
 | `TOOLS_REFERENCE.md` | Package/function reference and decision tree |
 | `test_skill.py` | 85-test comprehensive test suite |
 | `README.md` | This file |
@@ -70,7 +70,7 @@ Test coverage: 15 sections, 85 tests, covering:
 - Statistical tests (9 tests)
 - Confidence intervals (3 tests)
 - Model comparison (3 tests)
-- BixBench question patterns (7 tests)
+- question patterns (7 tests)
 - Edge cases and robustness (6 tests)
 - Data loading and processing (3 tests)
 - Effect size and interpretation (3 tests)

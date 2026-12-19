@@ -7,6 +7,8 @@ detailed-description: "Downloads binding score data across all public ChIP-seq e
 starting-prompt: Find target genes for a transcription factor using ChIP-Atlas public ChIP-seq data . .
 ---
 
+> **Requires the full OmicsClaw repository.** This folder is the skill text only. `scripts/`, `knowledge_base/`, and `references/` named below are not in this collection. Clone https://github.com/TianGzlab/OmicsClaw at `90a3bec3e6549bc33dddbf67e4b23869736c49d1` and run from that checkout. Details: `../README.md`.
+
 # ChIP-Atlas Target Genes
 
 Find target genes for any transcription factor using pre-computed ChIP-Atlas public ChIP-seq data.

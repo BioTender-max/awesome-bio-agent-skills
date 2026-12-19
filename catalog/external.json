@@ -1,0 +1,663 @@
+[
+  {
+    "source": "bioconductor",
+    "path": "skills/bioc-pkg-dev",
+    "name": "bioc-pkg-dev",
+    "category": "bioinformatics-general",
+    "description": "Guides package maintainers through Bioconductor submission, review tracking and maintenance after acceptance.",
+    "kind": "skill",
+    "note": "For packages intended for the Bioconductor repository."
+  },
+  {
+    "source": "bioconductor",
+    "path": "skills/bioc-pkg-review",
+    "name": "bioc-pkg-review",
+    "category": "bioinformatics-general",
+    "description": "Checks an R package against the Bioconductor submission rubric and identifies issues to address before review.",
+    "kind": "skill",
+    "note": "This self-check precedes the formal review."
+  },
+  {
+    "source": "bioconductor",
+    "path": "skills/build-check-bioccheck",
+    "name": "build-check-bioccheck",
+    "category": "bioinformatics-general",
+    "description": "Interprets R build and check results alongside BiocCheck findings, separating package issues from environment problems.",
+    "kind": "skill",
+    "note": "Requires R and BiocCheck."
+  },
+  {
+    "source": "bioconductor",
+    "path": "skills/improve-code-coverage",
+    "name": "improve-code-coverage",
+    "category": "bioinformatics-general",
+    "description": "Finds untested branches in R packages and identifies assertions that would pass even when a result is wrong.",
+    "kind": "skill",
+    "note": "Uses the covr package."
+  },
+  {
+    "source": "bioconductor",
+    "path": "skills/migrate-datapkg-to-zenodo",
+    "name": "migrate-datapkg-to-zenodo",
+    "category": "research-data",
+    "description": "Helps maintainers move bundled R datasets to Zenodo while keeping existing data access calls compatible.",
+    "kind": "skill",
+    "note": "For publicly redistributable data. Review the deposit separately."
+  },
+  {
+    "source": "biodsh",
+    "path": "biodsh-core/skills/anova-designs",
+    "name": "anova-designs",
+    "category": "bioinformatics-general",
+    "description": "Compares factorial, repeated-measures and split-plot ANOVA designs in Python, with documented checks against R.",
+    "kind": "skill"
+  },
+  {
+    "source": "biodsh",
+    "path": "biodsh-core/skills/data-format-bridge",
+    "name": "data-format-bridge",
+    "category": "bioinformatics-general",
+    "description": "Exports analysis tables to SPSS, Stata, R, GraphPad Prism and Excel while preserving the source file.",
+    "kind": "skill"
+  },
+  {
+    "source": "biodsh",
+    "path": "biodsh-core/skills/regression-robust-se",
+    "name": "regression-robust-se",
+    "category": "bioinformatics-general",
+    "description": "Estimates robust and clustered standard errors for regression models in Python and documents comparisons with R.",
+    "kind": "skill"
+  },
+  {
+    "source": "biodsh",
+    "path": "biodsh-core/skills/scrna-repro-audit",
+    "name": "scrna-repro-audit",
+    "category": "single-cell",
+    "description": "Checks a completed BioDSH run for missing files and inconsistent input, command and output records without rerunning the analysis.",
+    "kind": "skill"
+  },
+  {
+    "source": "bionemo",
+    "path": "library-skills/cuequivariance",
+    "name": "cuEquivariance",
+    "category": "bioinformatics-general",
+    "description": "GPU-accelerated equivariant neural network operations.",
+    "kind": "skill",
+    "license": "Apache-2.0",
+    "license_path": "library-skills/cuequivariance/SKILL.md"
+  },
+  {
+    "source": "bionemo",
+    "path": "library-skills/genomics-workflow-acceleration",
+    "name": "genomics-workflow-acceleration",
+    "category": "genomics",
+    "description": "Parabricks-powered GPU genomics pipeline acceleration.",
+    "kind": "skill",
+    "license": "CC-BY-4.0 AND Apache-2.0",
+    "license_path": "library-skills/genomics-workflow-acceleration/SKILL.md"
+  },
+  {
+    "source": "bionemo",
+    "path": "library-skills/nvmolkit-usage",
+    "name": "nvMolKit",
+    "category": "bioinformatics-general",
+    "description": "NVIDIA molecular toolkit for cheminformatics and property prediction.",
+    "kind": "skill",
+    "license": "Apache-2.0",
+    "license_path": "library-skills/nvmolkit-usage/SKILL.md"
+  },
+  {
+    "source": "bionemo",
+    "path": "library-skills/parabricks",
+    "name": "parabricks",
+    "category": "genomics",
+    "description": "NVIDIA Parabricks GPU-accelerated GATK4 variant calling.",
+    "kind": "skill",
+    "license": "CC-BY-4.0 AND Apache-2.0",
+    "license_path": "library-skills/parabricks/SKILL.md"
+  },
+  {
+    "source": "bionemo",
+    "path": "nim-skills/boltz2-nim",
+    "name": "boltz2-nim",
+    "category": "proteomics",
+    "description": "Boltz-2 biomolecular structure prediction via NVIDIA NIM API.",
+    "kind": "skill",
+    "license": "Apache-2.0 AND CC-BY-4.0",
+    "license_path": "nim-skills/boltz2-nim/SKILL.md"
+  },
+  {
+    "source": "bionemo",
+    "path": "nim-skills/diffdock-nim",
+    "name": "diffdock-nim",
+    "category": "proteomics",
+    "description": "DiffDock molecular docking via NVIDIA NIM API.",
+    "kind": "skill",
+    "license": "Apache-2.0 AND CC-BY-4.0",
+    "license_path": "nim-skills/diffdock-nim/SKILL.md"
+  },
+  {
+    "source": "bionemo",
+    "path": "nim-skills/evo2-nim",
+    "name": "evo2-nim",
+    "category": "genomics",
+    "description": "Evo2 genomic foundation model inference via NVIDIA NIM API.",
+    "kind": "skill",
+    "license": "Apache-2.0 AND CC-BY-4.0",
+    "license_path": "nim-skills/evo2-nim/SKILL.md"
+  },
+  {
+    "source": "bionemo",
+    "path": "nim-skills/genmol-nim",
+    "name": "genmol-nim",
+    "category": "biology-other",
+    "description": "GenMol molecule generation via NVIDIA NIM API.",
+    "kind": "skill",
+    "license": "Apache-2.0 AND CC-BY-4.0",
+    "license_path": "nim-skills/genmol-nim/SKILL.md"
+  },
+  {
+    "source": "bionemo",
+    "path": "nim-skills/molmim-nim",
+    "name": "molmim-nim",
+    "category": "biology-other",
+    "description": "MolMIM controlled molecular generation via NVIDIA NIM API.",
+    "kind": "skill",
+    "license": "Apache-2.0 AND CC-BY-4.0",
+    "license_path": "nim-skills/molmim-nim/SKILL.md"
+  },
+  {
+    "source": "bionemo",
+    "path": "nim-skills/msa-search-nim",
+    "name": "msa-search-nim",
+    "category": "proteomics",
+    "description": "MSA search for protein structure prediction via NVIDIA NIM API.",
+    "kind": "skill",
+    "license": "Apache-2.0 AND CC-BY-4.0",
+    "license_path": "nim-skills/msa-search-nim/SKILL.md"
+  },
+  {
+    "source": "bionemo",
+    "path": "nim-skills/openfold2-nim",
+    "name": "openfold2-nim",
+    "category": "proteomics",
+    "description": "OpenFold2 protein structure prediction via NVIDIA NIM API.",
+    "kind": "skill",
+    "license": "Apache-2.0 AND CC-BY-4.0",
+    "license_path": "nim-skills/openfold2-nim/SKILL.md"
+  },
+  {
+    "source": "bionemo",
+    "path": "nim-skills/openfold3-nim",
+    "name": "openfold3-nim",
+    "category": "proteomics",
+    "description": "OpenFold3 biomolecular complex structure prediction via NVIDIA NIM API.",
+    "kind": "skill",
+    "license": "Apache-2.0 AND CC-BY-4.0",
+    "license_path": "nim-skills/openfold3-nim/SKILL.md"
+  },
+  {
+    "source": "bionemo",
+    "path": "nim-skills/proteinmpnn-nim",
+    "name": "proteinmpnn-nim",
+    "category": "protein-design",
+    "description": "ProteinMPNN inverse folding / sequence design via NVIDIA NIM API.",
+    "kind": "skill",
+    "license": "Apache-2.0 AND CC-BY-4.0",
+    "license_path": "nim-skills/proteinmpnn-nim/SKILL.md"
+  },
+  {
+    "source": "bionemo",
+    "path": "nim-skills/rfdiffusion-nim",
+    "name": "rfdiffusion-nim",
+    "category": "protein-design",
+    "description": "RFdiffusion protein backbone design via NVIDIA NIM API.",
+    "kind": "skill",
+    "license": "Apache-2.0 AND CC-BY-4.0",
+    "license_path": "nim-skills/rfdiffusion-nim/SKILL.md"
+  },
+  {
+    "source": "bionemo",
+    "path": "open-models-skills/kermt",
+    "name": "kermt",
+    "category": "biology-other",
+    "description": "NVIDIA KERMT model resources.",
+    "kind": "collection"
+  },
+  {
+    "source": "bionemo",
+    "path": "open-models-skills/proteina-complexa",
+    "name": "proteina-complexa",
+    "category": "protein-design",
+    "description": "NVIDIA Proteina and Complexa resources.",
+    "kind": "collection"
+  },
+  {
+    "source": "bionemo",
+    "path": "workflows/generative-protein-binder-design",
+    "name": "generative-protein-binder-design",
+    "category": "workflow",
+    "description": "NVIDIA BioNeMo workflow collection.",
+    "kind": "collection"
+  },
+  {
+    "source": "clawbio",
+    "path": "skills/bigquery-public",
+    "name": "bigquery-public",
+    "category": "database-query",
+    "description": "Queries public BigQuery tables in read-only mode and records results with query metadata.",
+    "kind": "skill",
+    "note": "Requires a Google Cloud project. Query charges may apply."
+  },
+  {
+    "source": "clawbio",
+    "path": "skills/biostudies-fetch",
+    "name": "biostudies-fetch",
+    "category": "database-query",
+    "description": "Looks up EMBL-EBI BioStudies records and lists data files associated with a study.",
+    "kind": "skill",
+    "note": "Requires network access to EMBL-EBI."
+  },
+  {
+    "source": "clawbio",
+    "path": "skills/data-extractor",
+    "name": "data-extractor",
+    "category": "visualization",
+    "description": "Estimates numerical values from published charts using image calibration and vision analysis.",
+    "kind": "skill",
+    "note": "Uses Claude vision and OpenCV. Check estimates against source data."
+  },
+  {
+    "source": "clinical-research-toolkit",
+    "path": "skills/clinical-biostatistics-audit",
+    "name": "clinical-biostatistics-audit",
+    "category": "clinical",
+    "description": "Reviews clinical manuscripts against EQUATOR checklists and uses the clinres CLI to check reported statistics.",
+    "kind": "skill",
+    "note": "Requires the separate clinres command."
+  },
+  {
+    "source": "cqframework",
+    "path": "skills/fhir-extensions",
+    "name": "fhir-extensions",
+    "category": "clinical",
+    "description": "Looks up standard FHIR R4 extensions, their permitted contexts, value types and deprecation status.",
+    "kind": "skill",
+    "note": "Build the extension reference locally before use."
+  },
+  {
+    "source": "cqframework",
+    "path": "skills/ig-publisher",
+    "name": "ig-publisher",
+    "category": "workflow",
+    "description": "Helps build HL7 FHIR implementation guides and interpret quality reports from the IG Publisher.",
+    "kind": "skill",
+    "note": "Requires HL7 IG Publisher."
+  },
+  {
+    "source": "cqframework",
+    "path": "skills/modelinfo-docs",
+    "name": "modelinfo-docs",
+    "category": "clinical",
+    "description": "Generates and audits data dictionaries for Clinical Quality Language ModelInfo XML, including type conversions and code paths.",
+    "kind": "skill",
+    "note": "Requires Python 3.8 or later."
+  },
+  {
+    "source": "cqframework",
+    "path": "skills/uscore",
+    "name": "uscore",
+    "category": "clinical",
+    "description": "Compares required fields, terminology bindings and missing-data rules across US Core FHIR profiles 6.1.0 and 9.0.0.",
+    "kind": "skill",
+    "note": "US profiles only. Uses locally built reference tables."
+  },
+  {
+    "source": "dandi",
+    "path": "dandiset-metadata",
+    "name": "dandiset-metadata",
+    "category": "research-data",
+    "description": "Checks metadata for a DANDI dataset against author identifiers, affiliations, funders and linked publications.",
+    "kind": "skill",
+    "note": "Uses identifier lookups. Review proposed edits before publication."
+  },
+  {
+    "source": "dsh-literature",
+    "path": "skills/medical-literature",
+    "name": "medical-literature",
+    "category": "literature",
+    "description": "Uses a DeepSeek Harness plugin to search PubMed and Europe PMC with database-specific syntax and format citations in GB/T 7714 and other styles.",
+    "kind": "skill",
+    "note": "Search requires the DeepSeek Harness plugin."
+  },
+  {
+    "source": "fair4ai-bio",
+    "path": "skills/evaluate-dataset",
+    "name": "evaluate-dataset",
+    "category": "research-data",
+    "description": "Assesses biodiversity and ecology dataset documentation against the FAIR4AI-Bio checklist and returns a structured report.",
+    "kind": "skill",
+    "note": "Requires the checklist and resources in the upstream plugin."
+  },
+  {
+    "source": "fair4ai-bio",
+    "path": "skills/fair4ai-scoring",
+    "name": "fair4ai-scoring",
+    "category": "research-data",
+    "description": "Converts item-level assessment results into numerical FAIR4AI scores using the upstream scoring script.",
+    "kind": "skill",
+    "note": "Requires a completed evaluation JSON file."
+  },
+  {
+    "source": "fair4ai-bio",
+    "path": "skills/retrieve-metadata",
+    "name": "retrieve-metadata",
+    "category": "research-data",
+    "description": "Collects and caches dataset metadata from a landing page or a local directory for later review.",
+    "kind": "skill",
+    "note": "Part of the FAIR4AI-Bio evaluator."
+  },
+  {
+    "source": "fair4ai-bio",
+    "path": "skills/summarize-outputs",
+    "name": "summarize-outputs",
+    "category": "research-data",
+    "description": "Combines FAIR4AI reports into a scores table, a summary figure and a narrative, filtering out superseded runs.",
+    "kind": "skill",
+    "note": "For existing FAIR4AI assessment files."
+  },
+  {
+    "source": "kalaris",
+    "path": "skills/paper-corpus-rag",
+    "name": "paper-corpus-rag",
+    "category": "literature",
+    "description": "Indexes a local paper collection in SQLite and retrieves passages with page references for evidence checks across documents.",
+    "kind": "skill",
+    "note": "Requires SQLite with FTS5."
+  },
+  {
+    "source": "kalaris",
+    "path": "skills/reference-manager-interop",
+    "name": "reference-manager-interop",
+    "category": "literature",
+    "description": "Converts bibliographies between RIS, BibTeX and CSL-JSON and helps migrate collections across Zotero, Mendeley and EndNote.",
+    "kind": "skill",
+    "note": "Uses Python for format conversion."
+  },
+  {
+    "source": "kalaris",
+    "path": "skills/reproducibility-statement",
+    "name": "reproducibility-statement",
+    "category": "literature",
+    "description": "Drafts data and code availability statements, CRediT author contributions and disclosure checklists for journal submissions.",
+    "kind": "skill",
+    "note": "Review contribution and disclosure statements with the authors."
+  },
+  {
+    "source": "kalaris",
+    "path": "skills/research-knowledge-graph",
+    "name": "research-knowledge-graph",
+    "category": "literature",
+    "description": "Maps papers, authors and citations from a bibliography, with optional OpenAlex enrichment and graph exports for Gephi or NetworkX.",
+    "kind": "skill",
+    "note": "OpenAlex enrichment is optional."
+  },
+  {
+    "source": "kalaris",
+    "path": "skills/systematic-review-prisma",
+    "name": "systematic-review-prisma",
+    "category": "literature",
+    "description": "Organizes duplicate records, independent screening decisions and exclusion counts for PRISMA 2020 flow diagrams.",
+    "kind": "skill",
+    "note": "Requires screening decisions from reviewers."
+  },
+  {
+    "source": "kdense",
+    "path": "skills/bids",
+    "name": "bids",
+    "category": "research-data",
+    "description": "Checks neuroimaging dataset layouts against BIDS conventions and prepares metadata sidecars.",
+    "kind": "skill",
+    "note": "Uses PyBIDS. The skill declares its own license.",
+    "license": "CC-BY-4.0",
+    "license_path": "skills/bids/SKILL.md"
+  },
+  {
+    "source": "kdense",
+    "path": "skills/nwb-conversion",
+    "name": "nwb-conversion",
+    "category": "research-data",
+    "description": "Converts supported neuroimaging and behavioral recordings to NWB and checks timestamps, metadata and round-trip integrity.",
+    "kind": "skill",
+    "note": "Requires NeuroConv and PyNWB. Input formats are limited.",
+    "license": "MIT",
+    "license_path": "skills/nwb-conversion/SKILL.md"
+  },
+  {
+    "source": "medsci",
+    "path": "skills/fulltext-retrieval",
+    "name": "fulltext-retrieval",
+    "category": "literature",
+    "description": "Finds open-access copies for a DOI list through Europe PMC, Unpaywall and OpenAlex, and records papers that need manual access.",
+    "kind": "skill",
+    "note": "Requires Python 3.10 or later and a contact email."
+  },
+  {
+    "source": "medsci",
+    "path": "skills/manage-refs",
+    "name": "manage-refs",
+    "category": "literature",
+    "description": "Checks citation keys and Word cross-references, renders journal styles with Pandoc and converts numbered markers into Zotero fields.",
+    "kind": "skill",
+    "note": "Uses Pandoc for citation formatting."
+  },
+  {
+    "source": "medsci",
+    "path": "skills/obsidian-paper-vault",
+    "name": "obsidian-paper-vault",
+    "category": "literature",
+    "description": "Turns PDFs or Zotero collections into structured Obsidian notes, one per paper, and suggests links between related concepts.",
+    "kind": "skill",
+    "note": "Uses a local PDF collection or Zotero library."
+  },
+  {
+    "source": "medsci",
+    "path": "skills/verify-refs",
+    "name": "verify-refs",
+    "category": "literature",
+    "description": "Checks manuscript references against PubMed and Crossref, flags mismatched records and saves an audit report without editing the bibliography.",
+    "kind": "skill",
+    "note": "Requires access to bibliographic services."
+  },
+  {
+    "source": "microsoft-health",
+    "path": "skills/azure-health-data-services",
+    "name": "azure-health-data-services",
+    "category": "clinical",
+    "description": "Navigates Microsoft documentation for FHIR and DICOM data exchange, bulk transfers and service limits in Azure Health Data Services.",
+    "kind": "skill",
+    "note": "The license shown covers documentation. Code has separate MIT terms."
+  },
+  {
+    "source": "nature-skills",
+    "path": "skills/nature-figure",
+    "name": "nature-figure",
+    "category": "visualization",
+    "description": "Audits panel alignment and text or graphics collisions in PDF figures generated with Python or R.",
+    "kind": "skill",
+    "note": "Community project independent of Nature. The PDF audit uses PyMuPDF."
+  },
+  {
+    "source": "nature-skills",
+    "path": "skills/nature-polishing",
+    "name": "nature-polishing",
+    "category": "literature",
+    "description": "Revises or translates manuscript text while checking terminology, units, numerical precision and the strength of scientific claims.",
+    "kind": "skill",
+    "note": "Community project independent of Nature. Supports Chinese and English."
+  },
+  {
+    "source": "nextflow",
+    "path": "plugins/nextflow/skills/nextflow-history",
+    "name": "nextflow-history",
+    "category": "workflow",
+    "description": "Summarizes local Nextflow runs and cache entries to make previous analyses easier to audit.",
+    "kind": "skill",
+    "note": "Reads an existing local run history."
+  },
+  {
+    "source": "nextflow",
+    "path": "plugins/nextflow/skills/nextflow-schema",
+    "name": "nextflow-schema",
+    "category": "workflow",
+    "description": "Creates and reviews schemas for Nextflow parameters and sample sheets.",
+    "kind": "skill",
+    "note": "For workflow authors maintaining input specifications."
+  },
+  {
+    "source": "nextflow",
+    "path": "plugins/nextflow/skills/nf-data-lineage",
+    "name": "nf-data-lineage",
+    "category": "workflow",
+    "description": "Traces output files to the inputs and runs recorded in a Nextflow lineage store.",
+    "kind": "skill",
+    "note": "Requires Nextflow 25.04 or later with lineage enabled."
+  },
+  {
+    "source": "nextflow",
+    "path": "plugins/nextflow/skills/nf-test",
+    "name": "nf-test",
+    "category": "workflow",
+    "description": "Writes and reviews nf-test cases for Nextflow modules and workflows.",
+    "kind": "skill",
+    "note": "Running the tests requires nf-test."
+  },
+  {
+    "source": "openmed",
+    "path": "skills/etl-to-omop-cdm",
+    "name": "etl-to-omop-cdm",
+    "category": "clinical",
+    "description": "Maps previously coded OpenMed records into OMOP CDM 5.4 tables using a supplied OHDSI vocabulary.",
+    "kind": "skill",
+    "note": "Requires coded inputs and a separate OHDSI vocabulary."
+  },
+  {
+    "source": "openmed",
+    "path": "skills/generating-synthea-data",
+    "name": "generating-synthea-data",
+    "category": "clinical",
+    "description": "Creates synthetic health records with MITRE Synthea for software tests and demos in FHIR, C-CDA or CSV formats.",
+    "kind": "skill",
+    "note": "Requires Java and Synthea. Uses synthetic records."
+  },
+  {
+    "source": "openmed",
+    "path": "skills/parsing-hl7v2-messages",
+    "name": "parsing-hl7v2-messages",
+    "category": "clinical",
+    "description": "Parses HL7 v2 messages into segments and fields and locates embedded narrative text for further processing.",
+    "kind": "skill",
+    "note": "Parsing does not de-identify records."
+  },
+  {
+    "source": "openmedskills",
+    "path": "skills/evidence-synthesis/pico-extractor",
+    "name": "pico-extractor",
+    "category": "literature",
+    "description": "Organizes information from an abstract into population, intervention, comparator and outcome fields.",
+    "kind": "skill",
+    "note": "OpenMedSkills contributors. Check extracted fields against the article."
+  },
+  {
+    "source": "openmedskills",
+    "path": "skills/evidence-synthesis/risk-of-bias-assistant",
+    "name": "risk-of-bias-assistant",
+    "category": "literature",
+    "description": "Highlights possible sources of bias in study summaries and organizes supporting passages for a human reviewer.",
+    "kind": "skill",
+    "note": "OpenMedSkills contributors. Final judgments require human review."
+  },
+  {
+    "source": "pharma-skills",
+    "path": "km-digitizer",
+    "name": "km-digitizer",
+    "category": "clinical",
+    "description": "Extracts points from published Kaplan–Meier charts and checks how closely reconstructed curves match the image.",
+    "kind": "skill",
+    "note": "Uses PNG input. Reconstructed values are estimates.",
+    "license_path": "km-digitizer/LICENSE"
+  },
+  {
+    "source": "pharma-skills",
+    "path": "rounding",
+    "name": "rounding",
+    "category": "clinical",
+    "description": "Audits displayed clinical statistics for inconsistent precision, double rounding and differences between R and SAS.",
+    "kind": "skill",
+    "note": "Community tool for reviewing report tables.",
+    "license_path": "rounding/LICENSE"
+  },
+  {
+    "source": "posit",
+    "path": "alt-text",
+    "name": "alt-text",
+    "category": "visualization",
+    "description": "Writes and reviews alternative text for scientific figures in Quarto documents and pkgdown sites.",
+    "kind": "skill",
+    "note": "Covers both static images and code-generated plots."
+  },
+  {
+    "source": "posit",
+    "path": "ggsql/ggsql",
+    "name": "ggsql",
+    "category": "visualization",
+    "description": "Creates chart specifications alongside SQL queries using the ggsql grammar of graphics.",
+    "kind": "skill",
+    "note": "Requires ggsql for rendering."
+  },
+  {
+    "source": "pyomop",
+    "path": ".agents/skills/omop-migration-mapper",
+    "name": "omop-migration-mapper",
+    "category": "clinical",
+    "description": "Drafts a JSON mapping from a source schema to OMOP tables for review before a pyomop migration.",
+    "kind": "skill",
+    "note": "Use schema descriptions without patient records."
+  },
+  {
+    "source": "research-skills",
+    "path": "report-infographic-plates",
+    "name": "report-infographic-plates",
+    "category": "visualization",
+    "description": "Builds infographic pages for Typst or Quarto reports and checks displayed numbers against the original results table.",
+    "kind": "skill",
+    "note": "Requires the companion graphics toolchain, R and a report renderer."
+  },
+  {
+    "source": "research-skills",
+    "path": "reproducible-repo",
+    "name": "reproducible-repo",
+    "category": "research-data",
+    "description": "Packages a completed analysis for citation with a repository layout, CITATION.cff, Zenodo metadata and notes on restricted data.",
+    "kind": "skill",
+    "note": "Covers metadata preparation. Publishing requires a separate decision."
+  },
+  {
+    "source": "retraction-api",
+    "path": "skills/retraction-watch-research",
+    "name": "retraction-watch-research",
+    "category": "literature",
+    "description": "Screens DOIs and PMIDs for retractions, corrections and other notices through the Retraction Watch API or MCP server.",
+    "kind": "skill",
+    "note": "Third-party integration. The service and its data have separate terms."
+  },
+  {
+    "source": "zenodo",
+    "path": "skills/zenodo-guide",
+    "name": "zenodo-guide",
+    "category": "research-data",
+    "description": "Uses the Zenodo MCP server to resolve cited DOIs, distinguish dataset versions and inspect deposited files without publishing changes.",
+    "kind": "skill",
+    "note": "Requires the Zenodo MCP server."
+  }
+]

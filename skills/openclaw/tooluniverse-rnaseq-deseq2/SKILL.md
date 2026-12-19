@@ -7,8 +7,6 @@ description: Production-ready RNA-seq differential expression analysis using PyD
 
 Comprehensive differential expression analysis of RNA-seq count data using PyDESeq2, with integrated enrichment analysis (gseapy) and gene annotation via ToolUniverse.
 
-**BixBench Coverage**: Validated on 53 BixBench questions across 15 computational biology projects covering RNA-seq, miRNA-seq, and differential expression analysis tasks.
-
 ---
 
 ## Core Principles
@@ -360,7 +358,7 @@ See [references/output_formatting.md](references/output_formatting.md) for all f
 
 ---
 
-## Common BixBench Patterns
+## Common analysis patterns
 
 ### Pattern 1: Basic DEG Count
 **Question**: "How many genes show significant DE (padj < 0.05, |log2FC| > 0.5)?"
@@ -403,7 +401,7 @@ genewise = dds.var['genewise_dispersions']
 answer = (genewise < 1e-5).sum()
 ```
 
-See [references/bixbench_examples.md](references/bixbench_examples.md) for all 10 patterns with examples.
+See [references/question_patterns.md](references/question_patterns.md) for all 10 patterns with examples.
 
 ---
 
@@ -525,7 +523,7 @@ Detailed documentation for advanced topics:
 - [dispersion_analysis.md](references/dispersion_analysis.md) - Dispersion diagnostics
 - [enrichment_analysis.md](references/enrichment_analysis.md) - GO/KEGG/Reactome workflows
 - [output_formatting.md](references/output_formatting.md) - Format answers correctly
-- [bixbench_examples.md](references/bixbench_examples.md) - All 10 question patterns
+- [question_patterns.md](references/question_patterns.md) - All 10 question patterns
 - [troubleshooting.md](references/troubleshooting.md) - Common issues and debugging
 
 ## Utility Scripts

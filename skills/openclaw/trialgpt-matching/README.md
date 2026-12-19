@@ -71,6 +71,7 @@ TrialGPT is an NIH-developed framework for matching patients to clinical trials 
 
 - Requires up-to-date trial metadata; outdated data can misclassify eligibility.
 - LLM reasoning should be audited by clinical staff before enrollment decisions.
+- SIGIR and TREC test-set relevance labels (`qrels/test.tsv`) are not included in this checkout. Use the pipeline to rank trials for a patient. It does not score a run against those test sets.
 
 
 

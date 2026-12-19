@@ -7,6 +7,8 @@ detailed-description: Annotate genomic variants in VCF files with functional eff
 starting-prompt: Annotate my VCF file with functional effects and clinical significance . .
 ---
 
+> **Requires the full OmicsClaw repository.** This folder is the skill text only. `scripts/`, `knowledge_base/`, and `references/` named below are not in this collection. Clone https://github.com/TianGzlab/OmicsClaw at `90a3bec3e6549bc33dddbf67e4b23869736c49d1` and run from that checkout. Details: `../README.md`.
+
 # Genetic Variant Annotation
 
 Annotate genomic variants in VCF files with functional effects, clinical significance, and pathogenicity predictions.

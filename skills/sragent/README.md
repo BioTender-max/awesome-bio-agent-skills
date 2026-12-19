@@ -1,18 +1,16 @@
 # 📡 SRAgent
 
-[![Skills](https://img.shields.io/badge/Skills-1-00d4aa?style=flat-square&logo=databricks&logoColor=white)](https://github.com/ArcInstitute/SRAgent)
-[![Source](https://img.shields.io/badge/Source-ArcInstitute%2FSRAgent-0079d3?style=flat-square&logo=github&logoColor=white)](https://github.com/ArcInstitute/SRAgent)
-
 > SRA/GEO 数据库智能检索 · Intelligent SRA/GEO data retrieval
 > `SRA · GEO · NCBI data access`
 
----
+<!-- source-list:start -->
+
+1 local · [ArcInstitute/SRAgent](https://github.com/ArcInstitute/SRAgent) · [All topics](../../README.md#browse-by-topic)
 
 ## Skills List
 
-| 文件夹 · Folder | 技能名称 · Skill | 描述 · Description |
-|-----------------|-----------------|-------------------|
-| `claude-skill` | **sragent** | \| |
+| 文件夹 · Folder | 主题 · Topic | 描述 · Description |
+| --- | --- | --- |
+| [`claude-skill`](claude-skill/SKILL.md) | Biology and AI | Query the Sequence Read Archive (SRA), retrieve scientific publications, and analyze genomics metadata using the SRAgent toolkit. Supports accession conversion… |
 
----
-*1 skills · Source: [ArcInstitute/SRAgent](https://github.com/ArcInstitute/SRAgent)*
+<!-- source-list:end -->

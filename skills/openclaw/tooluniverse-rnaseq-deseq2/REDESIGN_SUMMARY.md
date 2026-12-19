@@ -42,7 +42,7 @@ skills/tooluniverse-rnaseq-deseq2/
 │   ├── dispersion_analysis.md (338 lines)
 │   ├── enrichment_analysis.md (390 lines)
 │   ├── output_formatting.md (287 lines)
-│   ├── bixbench_examples.md (457 lines)
+│   ├── question_patterns.md (457 lines)
 │   └── troubleshooting.md (397 lines)
 ├── scripts/
 │   ├── load_count_matrix.py (238 lines)
@@ -146,7 +146,7 @@ skills/tooluniverse-rnaseq-deseq2/
 - GSEA workflow
 - Organism-specific libraries
 - Complete DEG to enrichment example
-- Common BixBench patterns
+- Common analysis patterns
 
 ### output_formatting.md (287 lines)
 - Numeric precision (decimals, scientific)
@@ -156,13 +156,13 @@ skills/tooluniverse-rnaseq-deseq2/
 - Lists
 - Boolean/categorical
 - Tables
-- Common BixBench formats
+- Common formats
 - `format_answer()` function
 - Examples by question type
 - Avoiding mistakes
 - Validation
 
-### bixbench_examples.md (457 lines)
+### question_patterns.md (457 lines)
 **All 10 question patterns** with complete code:
 1. Basic DEG count
 2. Specific gene value

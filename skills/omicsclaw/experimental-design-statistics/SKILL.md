@@ -7,6 +7,8 @@ detailed-description: Guide statistical experimental design for genomics studies
 starting-prompt: Help me design a genomics experiment with power analysis and optimal batch assignment . .
 ---
 
+> **Requires the full OmicsClaw repository.** This folder is the skill text only. `scripts/`, `knowledge_base/`, and `references/` named below are not in this collection. Clone https://github.com/TianGzlab/OmicsClaw at `90a3bec3e6549bc33dddbf67e4b23869736c49d1` and run from that checkout. Details: `../README.md`.
+
 # Experimental Design and Statistical Planning
 
 Comprehensive workflow for statistical experimental design in genomics, from power analysis and sample size determination to batch-balanced experimental layouts and multiple testing strategy.

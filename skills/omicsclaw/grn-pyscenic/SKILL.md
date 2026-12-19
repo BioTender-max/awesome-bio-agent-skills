@@ -7,6 +7,8 @@ detailed-description: Discover gene regulatory networks (GRNs) de novo from sing
 starting-prompt: Infer gene regulatory networks and TF activity from my single-cell RNA-seq data . . 
 ---
 
+> **Requires the full OmicsClaw repository.** This folder is the skill text only. `scripts/`, `knowledge_base/`, and `references/` named below are not in this collection. Clone https://github.com/TianGzlab/OmicsClaw at `90a3bec3e6549bc33dddbf67e4b23869736c49d1` and run from that checkout. Details: `../README.md`.
+
 # Gene Regulatory Network Inference (pySCENIC)
 
 Infer gene regulatory networks (GRNs) de novo from single-cell RNA-seq data using pySCENIC. This workflow discovers transcription factor (TF) regulons directly from expression patterns and calculates cell-level TF activity scores.

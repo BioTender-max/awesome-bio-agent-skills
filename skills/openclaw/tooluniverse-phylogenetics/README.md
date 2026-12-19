@@ -1,10 +1,9 @@
 # tooluniverse-phylogenetics
 
-Production-ready phylogenetics and sequence analysis skill for the ToolUniverse ecosystem. Computes evolutionary metrics from multiple sequence alignments and phylogenetic trees using PhyKIT, Biopython, and DendroPy. Designed to solve BixBench phylogenetics questions with high accuracy.
+Production-ready phylogenetics and sequence analysis skill for the ToolUniverse ecosystem. Computes evolutionary metrics from multiple sequence alignments and phylogenetic trees using PhyKIT, Biopython, and DendroPy. Computes evolutionary metrics from alignments and phylogenetic trees.
 
 ## Coverage
 
-- **33 BixBench questions** across 8 projects (bix-4, bix-11, bix-12, bix-25, bix-35, bix-38, bix-45, bix-60)
 - Treeness, RCV, treeness/RCV, parsimony informative sites, evolutionary rate, DVMC, tree length
 - Mann-Whitney U tests, medians, percentiles, paired comparisons
 - Batch processing across hundreds of gene families

@@ -498,12 +498,11 @@ dvmc = phykit_dvmc("iqtree_output.treefile")
 
 ---
 
-## BixBench Patterns
+## Analysis patterns
 
 ### Pattern: Median Treeness
 
 ```python
-# Question: "What is the median treeness for fungi?"
 
 # 1. Discover and compute
 fungi_genes = discover_gene_files("data/fungi")
@@ -521,7 +520,6 @@ print(f"Median treeness: {median_treeness:.4f}")
 ### Pattern: Percentage Above Threshold
 
 ```python
-# Question: "What percentage of trees have treeness > 0.5?"
 
 treeness_values = list(batch_treeness(gene_files).values())
 above_threshold = sum(1 for v in treeness_values if v > 0.5)
@@ -533,7 +531,6 @@ print(f"Percentage > 0.5: {percentage:.2f}%")
 ### Pattern: Fold Change
 
 ```python
-# Question: "What is the fold change in median tree length (fungi / animals)?"
 
 fungi_lengths = list(batch_tree_length(fungi_genes).values())
 animal_lengths = list(batch_tree_length(animal_genes).values())

@@ -7,6 +7,8 @@ detailed-description: Analyze time-series patient data (RNA-seq, proteomics, met
 starting-prompt: Analyze disease progression trajectories from longitudinal patient omics data
 ---
 
+> **Requires the full OmicsClaw repository.** This folder is the skill text only. `scripts/`, `knowledge_base/`, and `references/` named below are not in this collection. Clone https://github.com/TianGzlab/OmicsClaw at `90a3bec3e6549bc33dddbf67e4b23869736c49d1` and run from that checkout. Details: `../README.md`.
+
 # Disease Progression Trajectory Analysis
 
 ## When to Use This Skill

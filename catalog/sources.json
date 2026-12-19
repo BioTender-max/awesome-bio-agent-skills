@@ -1,0 +1,180 @@
+{
+  "adaptyv": {
+    "repository": "adaptyvbio/protein-design-skills"
+  },
+  "bio-agent-skills-hub": {
+    "repository": "BioTender-max/awesome-bio-agent-skills"
+  },
+  "bioclaw": {
+    "repository": "Runchuan-BU/BioClaw"
+  },
+  "bioclaw_hub": {
+    "repository": "zongtingwei/Bioclaw_Skills_Hub"
+  },
+  "bioconductor": {
+    "repository": "Bioconductor/ai-agent-skills",
+    "revision": "a6f2fa22ebaff0a01272233aa62141b33c0203c5",
+    "license": "MIT"
+  },
+  "biodsh": {
+    "repository": "sagirimo/BioDSH",
+    "revision": "a89e2699cb64114527dace7b1dd63c8823b0a108",
+    "license": "MIT"
+  },
+  "bionemo": {
+    "repository": "NVIDIA-BioNeMo/bionemo-agent-toolkit",
+    "revision": "f53daaafc9e6292a15a1c521f46f9bf76dc082ca",
+    "license": "Mixed terms"
+  },
+  "bioskills": {
+    "repository": "GPTomics/bioSkills",
+    "status": "archived"
+  },
+  "claude-science": {
+    "repository": "JimLiu/science-skills",
+    "revision": "fb309c3"
+  },
+  "clawbio": {
+    "repository": "ClawBio/ClawBio",
+    "external_revision": "42b83cff1476e39794f4ee3eb4fe61a49ed5a5c0",
+    "license": "MIT"
+  },
+  "clinical-research-toolkit": {
+    "repository": "kaider22/clinical-research-toolkit",
+    "revision": "17a64a4e73285785f1bd30db734ca12e8f24941b",
+    "license": "MIT"
+  },
+  "cqframework": {
+    "repository": "cqframework/cqf-skills",
+    "revision": "1e3925e35644237080b039ee306ee4576a1896a3",
+    "license": "CC0-1.0"
+  },
+  "dandi": {
+    "repository": "dandi/dandi-skills",
+    "revision": "94da9442b73c1f0d54c5aacad9fb85075bf7c62e",
+    "license": "Apache-2.0"
+  },
+  "drugclaw": {
+    "repository": "QSong-github/DrugClaw"
+  },
+  "dsh-literature": {
+    "repository": "leexrisy/dsh-plugin-medical-literature",
+    "revision": "4cd06ef2e44097a1c054ba599c9af2e6e230249f",
+    "license": "MIT"
+  },
+  "evoskills": {
+    "repository": "EvoScientist/EvoSkills"
+  },
+  "fair4ai-bio": {
+    "repository": "FAIR4AI-Bio/evaluator",
+    "revision": "2ca5b9998a4163fa4e4ce790d5318ad0afdd3790",
+    "license": "MIT"
+  },
+  "kalaris": {
+    "repository": "KalarisLabs/research-agent-skills",
+    "revision": "bfae64b1ed7c07e217021f8127026aac1e0691fe",
+    "license": "MIT"
+  },
+  "kdense": {
+    "repository": "K-Dense-AI/scientific-agent-skills",
+    "external_revision": "157fc7be3a4b6784821be0b58fa19d69b26990e0"
+  },
+  "labclaw": {
+    "repository": "wu-yc/LabClaw"
+  },
+  "medgeclaw": {
+    "repository": "xjtulyc/MedgeClaw"
+  },
+  "medsci": {
+    "repository": "Aperivue/medsci-skills",
+    "revision": "433c4b6261fc4f77ed1229ddf09f1f371d20ac1f",
+    "license": "MIT"
+  },
+  "microsoft-health": {
+    "repository": "MicrosoftDocs/Agent-Skills",
+    "revision": "4b93b1c4f5b4e0af1b3f04d121d25c7a3931335b",
+    "license": "CC-BY-4.0"
+  },
+  "nature-skills": {
+    "repository": "Yuan1z0825/nature-skills",
+    "revision": "53cecc0d65c9a0113bd34e00e1e0567c8c38f60e",
+    "license": "Apache-2.0"
+  },
+  "neuroclaw": {
+    "repository": "CUHK-AIM-Group/NeuroClaw",
+    "status": "unavailable"
+  },
+  "nextflow": {
+    "repository": "seqeralabs/nextflow-plugin",
+    "revision": "99547ef9241f9e0b826ac81f5f0847ccd79a5998",
+    "license": "Apache-2.0"
+  },
+  "nobel": {
+    "repository": "ChrisLou-bioinfo/nobel-medicine-minds"
+  },
+  "omics": {
+    "repository": "fmschulz/omics-skills"
+  },
+  "omicsclaw": {
+    "repository": "TianGzlab/OmicsClaw",
+    "requires_upstream": true,
+    "revision": "90a3bec3e6549bc33dddbf67e4b23869736c49d1"
+  },
+  "openclaw": {
+    "repository": "FreedomIntelligence/OpenClaw-Medical-Skills"
+  },
+  "openmed": {
+    "repository": "maziyarpanahi/openmed",
+    "revision": "d107fec6d7e741b203c2f756bfcf8e2c307a61ca",
+    "license": "Apache-2.0"
+  },
+  "openmedskills": {
+    "repository": "salikkhann/openmedskills",
+    "revision": "795d892c4baff18751bf94aee82f0fcb2798cc4c",
+    "license": "CC-BY-4.0",
+    "license_path": "README.md"
+  },
+  "pantheon": {
+    "repository": "aristoteleo/PantheonOS"
+  },
+  "pharma-skills": {
+    "repository": "RConsortium/pharma-skills",
+    "revision": "d6afd507eb49ccf73b53d6ec7e4dbd8ae873ff51",
+    "license": "MIT"
+  },
+  "posit": {
+    "repository": "posit-dev/skills",
+    "revision": "2cacc6651c71834cdfa2055be63642c743669c2a",
+    "license": "MIT"
+  },
+  "pyomop": {
+    "repository": "dermatologist/pyomop",
+    "revision": "90096dfbde4cce6ac2ffd71fa63a45b5cda56209",
+    "license": "GPL-3.0"
+  },
+  "research-skills": {
+    "repository": "drarunmitra/research-skills",
+    "revision": "e1a44adcae7df60bab324ed4512a108922fe5d38",
+    "license": "CC-BY-4.0"
+  },
+  "retraction-api": {
+    "repository": "ToruOkadaOi/retraction_api",
+    "revision": "47e4225db7d52467c702c181013f80522156b34b",
+    "license": "MIT"
+  },
+  "sciagent": {
+    "repository": "jaechang-hits/SciAgent-Skills",
+    "status": "unavailable"
+  },
+  "sragent": {
+    "repository": "ArcInstitute/SRAgent"
+  },
+  "zamushwani": {
+    "repository": "zamushwani/biomedical-ai-skills"
+  },
+  "zenodo": {
+    "repository": "cyanheads/zenodo-mcp-server",
+    "revision": "991ea6e9d7e72b40a94223d1f98cf2dbd2cd6595",
+    "license": "Apache-2.0"
+  }
+}

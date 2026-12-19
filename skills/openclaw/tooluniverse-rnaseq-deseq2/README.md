@@ -4,7 +4,6 @@ Production-ready skill for RNA-seq differential expression analysis using PyDESe
 
 ## Coverage
 
-- **53 BixBench questions** across 15 projects
 - **25+ core DE analysis patterns** (basic DEG counting, specific gene lookup, multi-condition comparisons, dispersion diagnostics, enrichment integration)
 - **Any organism** (human, mouse, yeast, bacteria, etc.)
 

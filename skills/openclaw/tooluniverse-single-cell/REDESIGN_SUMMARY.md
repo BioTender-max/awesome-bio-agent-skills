@@ -24,7 +24,7 @@
 
 1. **Front matter** (description, when to use, principles)
 2. **High-level workflow decision tree** (full pipeline vs targeted analysis)
-3. **Common BixBench patterns** (6 patterns with minimal code examples)
+3. **Common analysis patterns** (6 patterns with minimal code examples)
 4. **Scanpy vs Seurat equivalents** (quick reference table)
 5. **When to use ToolUniverse tools** (integration points)
 6. **Data loading best practices** (orientation, metadata)
@@ -140,7 +140,7 @@
 - Less cognitive load (each file has single focus)
 - Better organization (grouped by topic)
 
-### 5. BixBench Coverage Preserved ✓
+### 5. Analysis coverage Preserved ✓
 - All 6 common patterns documented in SKILL.md
 - Full implementations in references
 - 18+ questions across 5 projects still covered
@@ -206,7 +206,7 @@ tooluniverse-single-cell/
 
 **None**. All functionality preserved:
 - ✅ All code examples still present (moved to references)
-- ✅ All BixBench patterns documented
+- ✅ All analysis patterns documented
 - ✅ test_skill.py unchanged (72/72 tests pass)
 - ✅ QUICK_START.md updated with new pointers
 - ✅ README.md updated with new structure
@@ -236,7 +236,7 @@ tooluniverse-single-cell/
 2. **Cell communication is huge** - Deserveslarge own 461-line guide (was buried in main doc)
 3. **Scripts are valuable** - Utility scripts reduce doc length and provide ready-to-use tools
 4. **Decision trees > code** - Main doc should focus on "when to use what", not "how to implement"
-5. **BixBench patterns are key** - 6 patterns cover 18+ questions, these belong in main doc
+5. **analysis patterns are key** - 6 patterns cover 18+ questions, these belong in main doc
 
 ---
 

@@ -7,6 +7,8 @@ detailed-description: "Build parsimonious biomarker panels (5-15 features) from 
 starting-prompt: Build a LASSO biomarker panel to predict treatment response from gene expression data.
 ---
 
+> **Requires the full OmicsClaw repository.** This folder is the skill text only. `scripts/`, `knowledge_base/`, and `references/` named below are not in this collection. Clone https://github.com/TianGzlab/OmicsClaw at `90a3bec3e6549bc33dddbf67e4b23869736c49d1` and run from that checkout. Details: `../README.md`.
+
 # LASSO Biomarker Panel Discovery & Validation
 
 Select minimal, interpretable biomarker panels from high-dimensional omics data using penalized logistic regression (LASSO/elastic net) with nested cross-validation and stability selection.
