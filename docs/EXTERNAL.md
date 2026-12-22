@@ -6,7 +6,7 @@ These links open a fixed upstream version. The bioskill CLI lists local folders 
 A collection counts once. License links show the upstream terms for the listed material.
 Data, services and bundled components may have separate terms.
 
-[bioconductor](#bioconductor) · [biodsh](#biodsh) · [bionemo](#bionemo) · [clawbio](#clawbio) · [clinical-research-toolkit](#clinical-research-toolkit) · [cqframework](#cqframework) · [dandi](#dandi) · [dsh-literature](#dsh-literature) · [fair4ai-bio](#fair4ai-bio) · [kalaris](#kalaris) · [kdense](#kdense) · [medsci](#medsci) · [microsoft-health](#microsoft-health) · [nature-skills](#nature-skills) · [nextflow](#nextflow) · [openmed](#openmed) · [openmedskills](#openmedskills) · [pharma-skills](#pharma-skills) · [posit](#posit) · [pyomop](#pyomop) · [research-skills](#research-skills) · [retraction-api](#retraction-api) · [zenodo](#zenodo)
+[bioconductor](#bioconductor) · [biodsh](#biodsh) · [bionemo](#bionemo) · [clawbio](#clawbio) · [clinical-research-toolkit](#clinical-research-toolkit) · [cqframework](#cqframework) · [dandi](#dandi) · [dsh-literature](#dsh-literature) · [fair4ai-bio](#fair4ai-bio) · [kalaris](#kalaris) · [kdense](#kdense) · [medsci](#medsci) · [microsoft-health](#microsoft-health) · [nature-skills](#nature-skills) · [nextflow](#nextflow) · [open-medical-reasoning](#open-medical-reasoning) · [openmed](#openmed) · [openmedskills](#openmedskills) · [pharma-skills](#pharma-skills) · [posit](#posit) · [pyomop](#pyomop) · [research-skills](#research-skills) · [retraction-api](#retraction-api) · [zenodo](#zenodo)
 
 ## bioconductor
 
@@ -170,6 +170,14 @@ Data, services and bundled components may have separate terms.
 | [nextflow-schema](https://github.com/seqeralabs/nextflow-plugin/tree/99547ef9241f9e0b826ac81f5f0847ccd79a5998/plugins/nextflow/skills/nextflow-schema) | Creates and reviews schemas for Nextflow parameters and sample sheets. For workflow authors maintaining input specifications. | [Apache-2.0](https://github.com/seqeralabs/nextflow-plugin/blob/99547ef9241f9e0b826ac81f5f0847ccd79a5998/LICENSE) |
 | [nf-data-lineage](https://github.com/seqeralabs/nextflow-plugin/tree/99547ef9241f9e0b826ac81f5f0847ccd79a5998/plugins/nextflow/skills/nf-data-lineage) | Traces output files to the inputs and runs recorded in a Nextflow lineage store. Requires Nextflow 25.04 or later with lineage enabled. | [Apache-2.0](https://github.com/seqeralabs/nextflow-plugin/blob/99547ef9241f9e0b826ac81f5f0847ccd79a5998/LICENSE) |
 | [nf-test](https://github.com/seqeralabs/nextflow-plugin/tree/99547ef9241f9e0b826ac81f5f0847ccd79a5998/plugins/nextflow/skills/nf-test) | Writes and reviews nf-test cases for Nextflow modules and workflows. Running the tests requires nf-test. | [Apache-2.0](https://github.com/seqeralabs/nextflow-plugin/blob/99547ef9241f9e0b826ac81f5f0847ccd79a5998/LICENSE) |
+
+## open-medical-reasoning
+
+[neurosymbolic-ai/open-medical-reasoning · 63d3639](https://github.com/neurosymbolic-ai/open-medical-reasoning/tree/63d3639605d08b6bc83cfab9dc3ceef9aa291906)
+
+| Entry | Summary and requirements | License |
+| --- | --- | --- |
+| [ypipe-open-medical-reasoning](https://github.com/neurosymbolic-ai/open-medical-reasoning/tree/63d3639605d08b6bc83cfab9dc3ceef9aa291906/SKILL.md) | Inspects 14 CC-BY-4.0 clinical guideline KnowledgeModules and a 34,658-triple WHO ATC drug-drug interaction RDF/SKOS engine via MCP without approximating thresholds in prose. Read-only discovery via https://ypipe.com/mcp; offline deterministic evaluation requires local YPipe runtime. | [CC-BY-4.0](https://github.com/neurosymbolic-ai/open-medical-reasoning/blob/63d3639605d08b6bc83cfab9dc3ceef9aa291906/LICENSES/CC-BY-4.0.txt) |
 
 ## openmed
 

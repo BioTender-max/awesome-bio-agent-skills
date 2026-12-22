@@ -659,5 +659,14 @@
     "description": "Uses the Zenodo MCP server to resolve cited DOIs, distinguish dataset versions and inspect deposited files without publishing changes.",
     "kind": "skill",
     "note": "Requires the Zenodo MCP server."
+  },
+  {
+    "source": "open-medical-reasoning",
+    "path": "SKILL.md",
+    "name": "ypipe-open-medical-reasoning",
+    "category": "clinical",
+    "description": "Inspects 14 CC-BY-4.0 clinical guideline KnowledgeModules and a 34,658-triple WHO ATC drug-drug interaction RDF/SKOS engine via MCP without approximating thresholds in prose.",
+    "kind": "skill",
+    "note": "Read-only discovery via https://ypipe.com/mcp; offline deterministic evaluation requires local YPipe runtime."
   }
 ]
