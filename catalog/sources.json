@@ -120,6 +120,12 @@
     "requires_upstream": true,
     "revision": "90a3bec3e6549bc33dddbf67e4b23869736c49d1"
   },
+  "open-medical-reasoning": {
+    "repository": "neurosymbolic-ai/open-medical-reasoning",
+    "revision": "63d3639605d08b6bc83cfab9dc3ceef9aa291906",
+    "license": "CC-BY-4.0",
+    "license_path": "LICENSES/CC-BY-4.0.txt"
+  },
   "openclaw": {
     "repository": "FreedomIntelligence/OpenClaw-Medical-Skills"
   },
