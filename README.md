@@ -7,8 +7,8 @@
 <!-- summary:start -->
 
 <p align="center">
-  <strong>1,690</strong>&nbsp;local&nbsp;folders&nbsp;·&nbsp;<strong>72</strong>&nbsp;external&nbsp;entries
-  &emsp; <strong>17</strong>&nbsp;topics&nbsp;·&nbsp;<a href="#sources"><strong>42</strong>&nbsp;sources</a>
+  <strong>1,690</strong>&nbsp;local&nbsp;folders&nbsp;·&nbsp;<strong>77</strong>&nbsp;external&nbsp;entries
+  &emsp; <strong>17</strong>&nbsp;topics&nbsp;·&nbsp;<a href="#sources"><strong>43</strong>&nbsp;sources</a>
 </p>
 
 <!-- summary:end -->
@@ -82,12 +82,12 @@ Open a topic to compare skills by source and access requirements. For a sequence
 | Topic                                                              | Local | External |
 | ------------------------------------------------------------------ | ----- | -------- |
 | [Literature and Scientific Writing](docs/catalog/literature.md)    | 52    | 14       |
-| [Research Data and Reproducibility](docs/catalog/research-data.md) | 6     | 10       |
+| [Research Data and Reproducibility](docs/catalog/research-data.md) | 6     | 11       |
 | [Genomics](docs/catalog/genomics.md)                               | 518   | 3        |
 | [Proteomics](docs/catalog/proteomics.md)                           | 166   | 5        |
 | [Single-Cell Analysis](docs/catalog/single-cell.md)                | 143   | 1        |
 | [Biology and AI](docs/catalog/biology-other.md)                    | 222   | 3        |
-| [Clinical and Medical](docs/catalog/clinical.md)                   | 148   | 11       |
+| [Clinical and Medical](docs/catalog/clinical.md)                   | 148   | 15       |
 | [Transcriptomics](docs/catalog/transcriptomics.md)                 | 91    | 0        |
 | [Database Query](docs/catalog/database-query.md)                   | 47    | 2        |
 | [Multi-Omics Integration](docs/catalog/multi-omics.md)             | 65    | 0        |
@@ -120,7 +120,7 @@ See the [OmicsClaw setup notes](skills/omicsclaw/README.md) for the required fil
 <!-- sources:start -->
 
 <details>
-<summary><strong>Browse all 42 source repositories</strong></summary>
+<summary><strong>Browse all 43 source repositories</strong></summary>
 
 Local counts include aliases to preserve each source’s original paths.
 
@@ -149,6 +149,7 @@ Local counts include aliases to preserve each source’s original paths.
 | [ArcInstitute/SRAgent](https://github.com/ArcInstitute/SRAgent)                                               | 1     | 0        | [Browse files](skills/sragent/)                                          |
 | [NVIDIA-BioNeMo/bionemo-agent-toolkit](https://github.com/NVIDIA-BioNeMo/bionemo-agent-toolkit)               | 0     | 17       | [View links](docs/EXTERNAL.md#bionemo)                                   |
 | [Bioconductor/ai-agent-skills](https://github.com/Bioconductor/ai-agent-skills)                               | 0     | 5        | [View links](docs/EXTERNAL.md#bioconductor)                              |
+| [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com)                         | 0     | 5        | [View links](docs/EXTERNAL.md#healthvietnam)                             |
 | [KalarisLabs/research-agent-skills](https://github.com/KalarisLabs/research-agent-skills)                     | 0     | 5        | [View links](docs/EXTERNAL.md#kalaris)                                   |
 | [sagirimo/BioDSH](https://github.com/sagirimo/BioDSH)                                                         | 0     | 4        | [View links](docs/EXTERNAL.md#biodsh)                                    |
 | [cqframework/cqf-skills](https://github.com/cqframework/cqf-skills)                                           | 0     | 4        | [View links](docs/EXTERNAL.md#cqframework)                               |
