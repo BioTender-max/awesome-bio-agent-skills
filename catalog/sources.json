@@ -70,6 +70,11 @@
     "revision": "2ca5b9998a4163fa4e4ce790d5318ad0afdd3790",
     "license": "MIT"
   },
+  "healthvietnam": {
+    "repository": "healthvietnam/healthvietnam.com",
+    "revision": "7334e6a10983ccb5701b15a32908112174cdd4f5",
+    "license": "CC-BY-4.0"
+  },
   "kalaris": {
     "repository": "KalarisLabs/research-agent-skills",
     "revision": "bfae64b1ed7c07e217021f8127026aac1e0691fe",

@@ -367,6 +367,51 @@
     "note": "For existing FAIR4AI assessment files."
   },
   {
+    "source": "healthvietnam",
+    "path": "skills/lab-result-interpreter",
+    "name": "lab-result-interpreter",
+    "category": "clinical",
+    "description": "Interprets blood-test and organ-function lab panels with 60 deterministic clinical calculators (CKD-EPI 2021, KFRE, FIB-4, Sampson-NIH 2020 lipids, mPAGE-B/REACH-B, and SI/US unit conversion).",
+    "kind": "skill",
+    "note": "Educational reference only; connects to the read-only Zero-PHI MCP endpoint (https://healthvietnam.com/mcp)."
+  },
+  {
+    "source": "healthvietnam",
+    "path": "skills/maternal-and-family-wellness",
+    "name": "maternal-and-family-wellness",
+    "category": "clinical",
+    "description": "Supports gestational weight/preeclampsia screening, pediatric fever dosing, child growth percentiles, 7-day HBPM blood pressure logs, and senior FRAIL/STEADI fall checks.",
+    "kind": "skill",
+    "note": "Educational reference only; uses the read-only MCP endpoint across 8 languages."
+  },
+  {
+    "source": "healthvietnam",
+    "path": "skills/medical-qa-research",
+    "name": "medical-qa-research",
+    "category": "clinical",
+    "description": "Answers evidence-based condition, diagnostic, medication, herb-drug interaction, and screening questions with red-flag triage and canonical clinical citations in 8 languages.",
+    "kind": "skill",
+    "note": "Educational reference only; connects to the read-only Remote MCP server (https://healthvietnam.com/mcp)."
+  },
+  {
+    "source": "healthvietnam",
+    "path": "skills/nutrition-and-diet-planner",
+    "name": "nutrition-and-diet-planner",
+    "category": "clinical",
+    "description": "Calculates WHO Asia-Pacific BMI, BMR/TDEE, WHtR visceral fat risk, GLP-1 protein targets, dietary macros, and vitamin/mineral Upper Limit safety checks.",
+    "kind": "skill",
+    "note": "Educational reference only; uses the read-only Zero-PHI Remote MCP endpoint."
+  },
+  {
+    "source": "healthvietnam",
+    "path": "skills/sea-multilingual-health-navigator",
+    "name": "sea-multilingual-health-navigator",
+    "category": "research-data",
+    "description": "Navigates 28 clinical specialties, 60 clinical calculators, 52 health quizzes, and public methodology centers across 8 Southeast Asian and international languages.",
+    "kind": "skill",
+    "note": "Read-only multilingual clinical directory via https://healthvietnam.com/mcp; requires a browser/client User-Agent header if probed directly."
+  },
+  {
     "source": "kalaris",
     "path": "skills/paper-corpus-rag",
     "name": "paper-corpus-rag",
