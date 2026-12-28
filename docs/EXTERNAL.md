@@ -6,7 +6,7 @@ These links open a fixed upstream version. The bioskill CLI lists local folders 
 A collection counts once. License links show the upstream terms for the listed material.
 Data, services and bundled components may have separate terms.
 
-[bioconductor](#bioconductor) · [biodsh](#biodsh) · [bionemo](#bionemo) · [clawbio](#clawbio) · [clinical-research-toolkit](#clinical-research-toolkit) · [cqframework](#cqframework) · [dandi](#dandi) · [dsh-literature](#dsh-literature) · [fair4ai-bio](#fair4ai-bio) · [kalaris](#kalaris) · [kdense](#kdense) · [medsci](#medsci) · [microsoft-health](#microsoft-health) · [nature-skills](#nature-skills) · [nextflow](#nextflow) · [openmed](#openmed) · [openmedskills](#openmedskills) · [pharma-skills](#pharma-skills) · [posit](#posit) · [pyomop](#pyomop) · [research-skills](#research-skills) · [retraction-api](#retraction-api) · [zenodo](#zenodo)
+[bioconductor](#bioconductor) · [biodsh](#biodsh) · [bionemo](#bionemo) · [clawbio](#clawbio) · [clinical-research-toolkit](#clinical-research-toolkit) · [cqframework](#cqframework) · [dandi](#dandi) · [dsh-literature](#dsh-literature) · [fair4ai-bio](#fair4ai-bio) · [kalaris](#kalaris) · [kdense](#kdense) · [labweave](#labweave) · [medsci](#medsci) · [microsoft-health](#microsoft-health) · [nature-skills](#nature-skills) · [nextflow](#nextflow) · [openmed](#openmed) · [openmedskills](#openmedskills) · [pharma-skills](#pharma-skills) · [posit](#posit) · [pyomop](#pyomop) · [research-skills](#research-skills) · [retraction-api](#retraction-api) · [zenodo](#zenodo)
 
 ## bioconductor
 
@@ -131,6 +131,14 @@ Data, services and bundled components may have separate terms.
 | --- | --- | --- |
 | [bids](https://github.com/K-Dense-AI/scientific-agent-skills/tree/157fc7be3a4b6784821be0b58fa19d69b26990e0/skills/bids) | Checks neuroimaging dataset layouts against BIDS conventions and prepares metadata sidecars. Uses PyBIDS. The skill declares its own license. | [CC-BY-4.0](https://github.com/K-Dense-AI/scientific-agent-skills/blob/157fc7be3a4b6784821be0b58fa19d69b26990e0/skills/bids/SKILL.md) |
 | [nwb-conversion](https://github.com/K-Dense-AI/scientific-agent-skills/tree/157fc7be3a4b6784821be0b58fa19d69b26990e0/skills/nwb-conversion) | Converts supported neuroimaging and behavioral recordings to NWB and checks timestamps, metadata and round-trip integrity. Requires NeuroConv and PyNWB. Input formats are limited. | [MIT](https://github.com/K-Dense-AI/scientific-agent-skills/blob/157fc7be3a4b6784821be0b58fa19d69b26990e0/skills/nwb-conversion/SKILL.md) |
+
+## labweave
+
+[founden-bot/labweave-mcp · 2d6c930](https://github.com/founden-bot/labweave-mcp/tree/2d6c93035ef9fdcb3b5d02653a352eee9e1934ec)
+
+| Entry | Summary and requirements | License |
+| --- | --- | --- |
+| [labweave-wet-lab-budget-and-cro-quotes](https://github.com/founden-bot/labweave-mcp/tree/2d6c93035ef9fdcb3b5d02653a352eee9e1934ec/plugins/labweave/skills/labweave) | Budgets wet-lab validation experiments against published US and European core facility rate sheets, compares 356 commercial CROs, checks lab instrument purchase benchmarks, and prepares structured quote requests via Labweave's keyless MCP server. Read-only pricing and lab discovery via https://labweave.co/api/mcp (no API key required); quote requests are only submitted after user review. | [MIT](https://github.com/founden-bot/labweave-mcp/blob/2d6c93035ef9fdcb3b5d02653a352eee9e1934ec/LICENSE) |
 
 ## medsci
 
