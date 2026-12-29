@@ -82,6 +82,11 @@
   "labclaw": {
     "repository": "wu-yc/LabClaw"
   },
+  "labweave": {
+    "repository": "founden-bot/labweave-mcp",
+    "revision": "2d6c93035ef9fdcb3b5d02653a352eee9e1934ec",
+    "license": "MIT"
+  },
   "medgeclaw": {
     "repository": "xjtulyc/MedgeClaw"
   },

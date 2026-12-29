@@ -659,5 +659,14 @@
     "description": "Uses the Zenodo MCP server to resolve cited DOIs, distinguish dataset versions and inspect deposited files without publishing changes.",
     "kind": "skill",
     "note": "Requires the Zenodo MCP server."
+  },
+  {
+    "source": "labweave",
+    "path": "plugins/labweave/skills/labweave",
+    "name": "labweave-wet-lab-budget-and-cro-quotes",
+    "category": "research-data",
+    "description": "Budgets wet-lab validation experiments against published US and European core facility rate sheets, compares 356 commercial CROs, checks lab instrument purchase benchmarks, and prepares structured quote requests via Labweave's keyless MCP server.",
+    "kind": "skill",
+    "note": "Read-only pricing and lab discovery via https://labweave.co/api/mcp (no API key required); quote requests are only submitted after user review."
   }
 ]
