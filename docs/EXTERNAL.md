@@ -218,11 +218,11 @@ Data, services and bundled components may have separate terms.
 
 ## rbai-scholar
 
-[Insightwithhari/rbai-scholar · 52ca635](https://github.com/Insightwithhari/rbai-scholar/tree/52ca63506475caf47505be1a0f1643bb7268d3f4)
+[Insightwithhari/rbai-scholar · 72452b7](https://github.com/Insightwithhari/rbai-scholar/tree/72452b7bd335e8df933b4e7eabb1ef7fc9b5cb10)
 
 | Entry | Summary and requirements | License |
 | --- | --- | --- |
-| [rbai-scholar](https://github.com/Insightwithhari/rbai-scholar/tree/52ca63506475caf47505be1a0f1643bb7268d3f4/skills/rbai-scholar) | Searches more than 24 million biomedical abstracts in RBAi Scholar by meaning, by exact terms or both, checks PMIDs and DOIs, and lists similar, cited and citing papers. Requires the hosted RBAi Scholar MCP server or REST API, which is closed source, with a sign-in or API key. A free key allows 20 searches a day. | [MIT](https://github.com/Insightwithhari/rbai-scholar/blob/52ca63506475caf47505be1a0f1643bb7268d3f4/LICENSE) |
+| [rbai-scholar](https://github.com/Insightwithhari/rbai-scholar/tree/72452b7bd335e8df933b4e7eabb1ef7fc9b5cb10/skills/rbai-scholar) | Searches more than 24 million biomedical abstracts in RBAi Scholar by meaning, by exact terms or both, checks PMIDs and DOIs, and lists similar, cited and citing papers. Requires the hosted RBAi Scholar MCP server or REST API, which is closed source, with a sign-in or API key. A free key allows 20 searches a day. | [MIT](https://github.com/Insightwithhari/rbai-scholar/blob/72452b7bd335e8df933b4e7eabb1ef7fc9b5cb10/LICENSE) |
 
 ## research-skills
 
