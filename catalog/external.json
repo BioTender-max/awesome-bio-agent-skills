@@ -625,6 +625,15 @@
     "note": "Use schema descriptions without patient records."
   },
   {
+    "source": "rbai-scholar",
+    "path": "skills/rbai-scholar",
+    "name": "rbai-scholar",
+    "category": "literature",
+    "description": "Searches more than 24 million biomedical abstracts in RBAi Scholar by meaning, by exact terms or both, checks PMIDs and DOIs, and lists similar, cited and citing papers.",
+    "kind": "skill",
+    "note": "Requires the hosted RBAi Scholar MCP server or REST API, which is closed source, with a sign-in or API key. A free key allows 20 searches a day."
+  },
+  {
     "source": "research-skills",
     "path": "report-infographic-plates",
     "name": "report-infographic-plates",
