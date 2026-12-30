@@ -6,7 +6,7 @@ These links open a fixed upstream version. The bioskill CLI lists local folders 
 A collection counts once. License links show the upstream terms for the listed material.
 Data, services and bundled components may have separate terms.
 
-[bioconductor](#bioconductor) · [biodsh](#biodsh) · [bionemo](#bionemo) · [clawbio](#clawbio) · [clinical-research-toolkit](#clinical-research-toolkit) · [cqframework](#cqframework) · [dandi](#dandi) · [dsh-literature](#dsh-literature) · [fair4ai-bio](#fair4ai-bio) · [kalaris](#kalaris) · [kdense](#kdense) · [medsci](#medsci) · [microsoft-health](#microsoft-health) · [nature-skills](#nature-skills) · [nextflow](#nextflow) · [openmed](#openmed) · [openmedskills](#openmedskills) · [pharma-skills](#pharma-skills) · [posit](#posit) · [pyomop](#pyomop) · [research-skills](#research-skills) · [retraction-api](#retraction-api) · [zenodo](#zenodo)
+[bioconductor](#bioconductor) · [biodsh](#biodsh) · [bionemo](#bionemo) · [clawbio](#clawbio) · [clinical-research-toolkit](#clinical-research-toolkit) · [cqframework](#cqframework) · [dandi](#dandi) · [dsh-literature](#dsh-literature) · [fair4ai-bio](#fair4ai-bio) · [kalaris](#kalaris) · [kdense](#kdense) · [medsci](#medsci) · [microsoft-health](#microsoft-health) · [nature-skills](#nature-skills) · [nextflow](#nextflow) · [openmed](#openmed) · [openmedskills](#openmedskills) · [pharma-skills](#pharma-skills) · [posit](#posit) · [pyomop](#pyomop) · [rbai-scholar](#rbai-scholar) · [research-skills](#research-skills) · [retraction-api](#retraction-api) · [zenodo](#zenodo)
 
 ## bioconductor
 
@@ -215,6 +215,14 @@ Data, services and bundled components may have separate terms.
 | Entry | Summary and requirements | License |
 | --- | --- | --- |
 | [omop-migration-mapper](https://github.com/dermatologist/pyomop/tree/90096dfbde4cce6ac2ffd71fa63a45b5cda56209/.agents/skills/omop-migration-mapper) | Drafts a JSON mapping from a source schema to OMOP tables for review before a pyomop migration. Use schema descriptions without patient records. | [GPL-3.0](https://github.com/dermatologist/pyomop/blob/90096dfbde4cce6ac2ffd71fa63a45b5cda56209/LICENSE) |
+
+## rbai-scholar
+
+[Insightwithhari/rbai-scholar · 72452b7](https://github.com/Insightwithhari/rbai-scholar/tree/72452b7bd335e8df933b4e7eabb1ef7fc9b5cb10)
+
+| Entry | Summary and requirements | License |
+| --- | --- | --- |
+| [rbai-scholar](https://github.com/Insightwithhari/rbai-scholar/tree/72452b7bd335e8df933b4e7eabb1ef7fc9b5cb10/skills/rbai-scholar) | Searches more than 24 million biomedical abstracts in RBAi Scholar by meaning, by exact terms or both, checks PMIDs and DOIs, and lists similar, cited and citing papers. Requires the hosted RBAi Scholar MCP server or REST API, which is closed source, with a sign-in or API key. A free key allows 20 searches a day. | [MIT](https://github.com/Insightwithhari/rbai-scholar/blob/72452b7bd335e8df933b4e7eabb1ef7fc9b5cb10/LICENSE) |
 
 ## research-skills
 

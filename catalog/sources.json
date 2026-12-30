@@ -152,6 +152,11 @@
     "revision": "90096dfbde4cce6ac2ffd71fa63a45b5cda56209",
     "license": "GPL-3.0"
   },
+  "rbai-scholar": {
+    "repository": "Insightwithhari/rbai-scholar",
+    "revision": "72452b7bd335e8df933b4e7eabb1ef7fc9b5cb10",
+    "license": "MIT"
+  },
   "research-skills": {
     "repository": "drarunmitra/research-skills",
     "revision": "e1a44adcae7df60bab324ed4512a108922fe5d38",
